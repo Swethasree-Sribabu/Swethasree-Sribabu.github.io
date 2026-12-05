@@ -1,4 +1,128 @@
 <!DOCTYPE html>
-
-<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><meta content="light" name="color-scheme"/><title>BlendME | Swethasree Sribabu</title><meta content="Published BlendME dataset and annotation research." name="description"/><link href="data:," rel="icon"/><link href="../../style.css" rel="stylesheet"/></head><body><a class="skip-link" data-goatcounter-click="project-blendme" href="#main">Skip to content</a><main class="page" id="main"><nav aria-label="Primary" class="top-nav"><a href="../../#research">Research</a><a href="../../#projects">Projects</a><a data-goatcounter-click="cv-download" href="../../assets/Swethasree_Sribabu_CV.pdf">CV</a></nav><div class="project-page"><p><a href="../../index.html#research">All research</a></p><h1 data-read-event="open-project-blendme">BlendME</h1><p class="project-subtitle">A VR Blendshape Microexpression Dataset with Retrospective Self-Annotation</p><p><strong>Swethasree Sribabu</strong>, Vishnu Raj, Gouthaman KV, Manivannan Muniyandi<br/><em>CVPR 2026 Workshop on Subtle Visual Computing · Best Paper Honorable Mention</em></p><p><a data-goatcounter-click="blendme-paper" href="https://github.com/Swethasree-Sribabu/BlendME/raw/main/BlendME_CVPR_SVC_2026.pdf">paper</a> / <a data-goatcounter-click="blendme-project" href="https://swethasree-sribabu.github.io/BlendME/">published project</a> / <a data-goatcounter-click="blendme-dataset" href="https://swethasree-sribabu.github.io/BlendME/#dataset">dataset</a></p><p class="research-note"><strong>Question I asked:</strong> Can a VR headset capture brief facial movements and support retrospective annotation without an external face camera?</p><p class="research-note"><strong>What I found:</strong> For disgust, AU-level comparison with CASME II gave Spearman ρ = +0.717 (p = 0.002), with 18 BlendME clips and 62 CASME II clips (Table 4). The headset-to-AU mapping is approximate; this is a cross-dataset comparison, not concurrent camera validation.</p><h2>Capture and retrospective annotation</h2><figure><img alt="Published BlendME Figure 1: end-to-end headset capture and retrospective self-annotation pipeline" height="296" src="../../assets/blendme-pipeline.jpg" width="1600"/></figure><p>I built the VR-native capture protocol, Temporal Residual Microactivation (TRM) candidate detection and avatar-replay self-annotation tool. Participants use the tool to label their retrospective reports of what they felt; we recorded 30 participants and retained 112 quality-filtered clips from 21 people.</p><figure><img alt="Emotion-specific facial-activation maps from published BlendME Figure 3" height="540" src="../../assets/blendme-figure3.jpg" width="986"/><figcaption>Figure 3 from the published BlendME paper: emotion-specific blendshape activation maps on the avatar mesh.</figcaption></figure><p>Facial movement and retrospective self-report are distinct measurements.</p><p><a href="../../index.html#research">Return to research</a></p></div><footer class="footer"><p><a data-goatcounter-click="template-source" href="https://github.com/jonbarron/jonbarron_website">Website template from Jon Barron</a></p></footer></main><script defer="" src="../../site-analytics.js"></script><script data-goatcounter="https://swethasree.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
-</body></html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <meta content="light" name="color-scheme"/>
+  <title>
+   BlendME: A VR Blendshape Microexpression Dataset with Retrospective Self-Annotation | Swethasree Sribabu
+  </title>
+  <meta content="BlendME: A VR Blendshape Microexpression Dataset with Retrospective Self-Annotation. Project video, summary, paper and key facts." name="description"/>
+  <link href="data:," rel="icon"/>
+  <link href="../../style.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <a class="skip-link" href="#main">
+   Skip to content
+  </a>
+  <main class="page" id="main" tabindex="-1">
+   <nav aria-label="Primary" class="top-nav">
+    <a data-goatcounter-click="return-research" href="../../#research">
+     Research
+    </a>
+    <a data-goatcounter-click="return-projects" href="../../#projects">
+     Projects
+    </a>
+    <a data-goatcounter-click="cv-download" href="../../assets/Swethasree_Sribabu_CV.pdf">
+     CV
+    </a>
+   </nav>
+   <article class="project-page">
+    <h1 data-read-event="open-project-blendme">
+     BlendME: A VR Blendshape Microexpression Dataset with Retrospective Self-Annotation
+    </h1>
+    <p>
+     BlendME captures brief facial cues directly from Meta Quest Pro blendshape activations. I built the first VR-native microexpression dataset, created Temporal Residual Micro-activation (TRM) candidate detection, and built retrospective self-annotation so participants could label avatar replays of those moments instead of trained experts labelling every frame.
+    </p>
+    <video aria-label="BlendME project video" class="project-video" controls="" data-video-event="blendme" playsinline="" poster="../../assets/video/blendme/poster.jpg" preload="metadata">
+     <source src="../../assets/video/blendme/blendme_final.mp4" type="video/mp4"/>
+     <source src="../../assets/video/blendme/blendme_final.webm" type="video/webm"/>
+     Your browser does not support embedded video.
+     <a data-goatcounter-click="blendme-video-download" href="../../assets/video/blendme/blendme_final.mp4">
+      Download the video
+     </a>
+     .
+    </video>
+    <p class="video-note">
+     Music only; no spoken narration. Explanations appear as on-screen text.
+    </p>
+    <details class="video-transcript">
+     <summary>
+      Video text and visual description
+     </summary>
+     <p>
+      The music-only video opens with BlendME’s title, authors and CVPR 2026 Workshop on Subtle Visual Computing credit. A rendered avatar asks whether a VR headset can capture brief movements while people try to keep a neutral face. The avatar is driven by the author’s own headset session.
+     </p>
+     <p>
+      The published workflow figure shows calibration and a neutral baseline, watching 14 emotion-eliciting videos while suppressing reactions, recording numerical blendshape weights on Quest Pro at 45 Hz, and self-report. Stimulus imagery is masked.
+     </p>
+     <p>
+      A mirrored avatar and an illustrative brow trace show brief changes. Brow movement relative to baseline is amplified for visibility. Raw blendshape weight, TRM energy and an adaptive threshold are plotted together. TRM flags energy peaks; its duration filter keeps candidate events lasting 40 to 500 ms, measured at half the threshold. A longer event is excluded. This illustrative brow example uses the author’s recording; published clip spotting prioritized lower-face channels.
+     </p>
+     <p>
+      A crop of the published self-annotation interface highlights candidate markers. After recording, participants reviewed stimulus and avatar replay together and flagged suspected false positives. Candidates had to fall near stimulus moments agreed on by independent annotators. In-headset trial reports supplied the emotion labels.
+     </p>
+     <p>
+      The dataset card reports 112 high-confidence clips from 21 of 30 participants; all 30 completed full sessions. Quality checks targeted artifacts such as blinks. Published Figure 3 shows activation maps: red means higher average activation relative to neutral. A shared pattern spans emotions; the disgust panel labels nose wrinkler, upper lip raiser and chin raiser.
+     </p>
+     <p>
+      The result card compares mean facial action profiles, approximately mapping headset weights to 16 facial action units. Disgust showed the strongest agreement with expert-coded CASME II: Spearman ρ = +0.717, p = 0.002, using 18 BlendME clips and 62 CASME II clips. Agreement varied by emotion. This cross-dataset average-profile comparison does not establish individual-event fidelity; that needs synchronized high-speed camera validation.
+     </p>
+     <p>
+      The closing card gives the Best Paper Honorable Mention at the CVPR 2026 Workshop on Subtle Visual Computing and the published BlendME project address. The soundtrack is original music generated for the video.
+     </p>
+    </details>
+    <p>
+     <a data-goatcounter-click="blendme-paper" href="https://openaccess.thecvf.com/content/CVPR2026W/SVC/html/Sribabu_BlendME_A_VR_Blendshape_Microexpression_Dataset_with_Retrospective_Self-Annotation_CVPRW_2026_paper.html">
+      Paper (CVF Open Access)
+     </a>
+    </p>
+    <h2>
+     Key facts
+    </h2>
+    <ul class="key-facts">
+     <li>
+      112 high-confidence clips from 21 of 30 participants.
+     </li>
+     <li>
+      Meta Quest Pro blendshape activations provide VR-native facial data.
+     </li>
+     <li>
+      TRM spots moments where a microexpression may have occurred; participants label avatar replays.
+     </li>
+     <li>
+      CVPR 2026 Workshop on Subtle Visual Computing; Best Paper Honorable Mention; oral.
+     </li>
+    </ul>
+    <p>
+     <a data-goatcounter-click="blendme-video-download" href="../../assets/video/blendme/blendme_final.mp4">
+      Download video
+     </a>
+    </p>
+    <p>
+     <a data-goatcounter-click="blendme-dataset" href="https://swethasree-sribabu.github.io/BlendME/#dataset">
+      Dataset and published project
+     </a>
+    </p>
+    <figure>
+     <img alt="Published BlendME capture and retrospective self-annotation pipeline" height="296" src="../../assets/blendme-pipeline.jpg" width="1600"/>
+    </figure>
+    <p>
+     <a data-goatcounter-click="project-framevr" href="../../framevr/">
+      FRAME VR video &amp; project
+     </a>
+    </p>
+   </article>
+   <footer class="footer">
+    <p>
+     <a data-goatcounter-click="template-source" href="https://github.com/jonbarron/jonbarron_website">
+      Website template from Jon Barron
+     </a>
+    </p>
+   </footer>
+  </main>
+  <script defer="" src="../../site-analytics.js">
+  </script>
+  <script data-goatcounter="https://swethasree.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+ </body>
+</html>

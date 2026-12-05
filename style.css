@@ -83,3 +83,13 @@ figcaption { color:#555; margin-top:12px; }
 .project-page .project-thumbnail img { width:160px; height:160px; }
 
 .research-note { margin:8px 0; }
+
+.project-video { display:block; width:100%; height:auto; aspect-ratio:16/9; background:#171717; }
+.video-note { font-size:14px; color:#555; }
+.key-facts { padding-left:24px; }
+.key-facts li { margin:10px 0; }
+.project-page a { overflow-wrap:anywhere; }
+
+.video-transcript { margin:16px 0; }
+.video-transcript summary { cursor:pointer; color:#1767ae; text-decoration:underline; }
+.video-transcript summary:focus-visible { outline:2px solid #1767ae; outline-offset:4px; }

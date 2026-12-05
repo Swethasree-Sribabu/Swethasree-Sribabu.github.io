@@ -1,4 +1,5 @@
-/* In-memory read markers for the author's existing GoatCounter account. */
+/* In-memory read and video events for the author's existing GoatCounter account.
+   Link clicks use the existing tag's data-goatcounter-click binding. */
 (() => {
   'use strict';
   if (window.__portfolioReadMarkers) return;
@@ -25,7 +26,34 @@
 
   const script = document.querySelector('script[data-goatcounter]');
   if (script) script.addEventListener('load', flush, { once: true });
-  if (!('IntersectionObserver' in window)) return;
+  const queue = (path, title) => {
+    if (!sent.has(path)) pending.set(path, title);
+    flush();
+  };
+
+  document.querySelectorAll('video[data-video-event]').forEach(video => {
+    const slug = video.dataset.videoEvent;
+    video.addEventListener('play', () => queue(`video-${slug}-play`, `${slug}: play`));
+    const progress = () => {
+      if (!Number.isFinite(video.duration) || video.duration <= 0) return;
+      // played is the union of ranges actually played: seeking past a section
+      // does not count that section, and replays do not inflate coverage.
+      let watched = 0;
+      for (let i = 0; i < video.played.length; i++) {
+        watched += video.played.end(i) - video.played.start(i);
+      }
+      for (const percent of [25, 50, 75, 100]) {
+        const reached = percent === 100
+          ? video.ended && watched >= video.duration - 0.5
+          : watched / video.duration >= percent / 100;
+        if (reached) queue(`video-${slug}-${percent}`, `${slug}: ${percent}% watched`);
+      }
+    };
+    video.addEventListener('timeupdate', progress);
+    video.addEventListener('ended', progress);
+  });
+
+  if (!('IntersectionObserver' in window)) { flush(); return; }
 
   const observer = new IntersectionObserver(entries => {
     for (const entry of entries) {
