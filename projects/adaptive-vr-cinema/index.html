@@ -35,16 +35,16 @@
      I built an adaptive VR film that runs entirely on a standalone VR headset. It analyzes each viewer's face in about half a second, without an external computer, and changes its scenes in response to their facial reactions. A per-viewer rule selects scenes; the separate recognition model logs predictions. I ran a study with 36 viewers: of the 35 who answered the survey, 4 felt a film had changed in response to them, and 25 were unsure.
     </p>
     <video aria-label="FRAMEVR project video" class="project-video" controls="" data-video-event="framevr" playsinline="" poster="../../assets/video/framevr/poster.png" preload="metadata">
-     <source src="../../assets/video/framevr/framevr_public_v3_narrated.mp4" type="video/mp4"/>
-     <track default="" kind="captions" label="English" src="../../assets/video/framevr/captions.vtt" srclang="en"/>
+     <source src="../../assets/video/framevr/framevr_public_v3_patched.mp4" type="video/mp4"/>
+     <track default="" kind="captions" label="English" src="../../assets/video/framevr/framevr_public_v3_patched.vtt" srclang="en"/>
      Your browser does not support embedded video.
-     <a data-goatcounter-click="framevr-video-download" href="../../assets/video/framevr/framevr_public_v3_narrated.mp4">
+     <a data-goatcounter-click="framevr-video-download" href="../../assets/video/framevr/framevr_public_v3_patched.mp4">
       Download the video
      </a>
      .
     </video>
     <p class="video-note">
-     Narrated project explainer with English captions. The study measures system behavior and viewer reports separately.
+     Narrated project explainer with English captions. On-screen text and captions use SpontNet; the original narration retains the earlier corpus name. The study measures system behavior and viewer reports separately.
     </p>
     <details class="video-transcript">
      <summary>
@@ -54,7 +54,7 @@
       Original schematic drawings show headset readings flowing through a personal face rule to milder, similar or stronger scenes. Scene paths illustrate the fixed opening and ending, unused scene choices and a content check. A choice chart distinguishes all adaptive choices from those with usable readings; the narration states both denominators. No participant footage appears.
      </p>
      <p>
-      VR headsets can read small facial movements while people watch. Can a film use those movements to choose its next scene? The authors prepared scenes with different pilot-rated disgust levels. The opening and ending stay fixed, while scenes in the middle can change order. Before each film, the headset records a 10-second resting-face baseline for that viewer. The face rule compares later readings with this personal baseline. The rule compares nose wrinkle and upper-lip raise with the viewer’s own baseline. A strong reading asks for a milder unused scene, a weak reading for a stronger one, and an in-between reading for similar intensity. A small recognition model also ran on the headset. It logged expression predictions alongside the film system. The separate face rule chose the scenes. The separate Spont-VR corpus contains 5,602 labelled events from 45 people. It was collected using the protocol introduced by the earlier BlendME work. 36 viewers each watched a fixed-order film, a film responding to their own face, and a replay of someone else’s adaptive order. 3 replay sessions used a preset order when a prior replay was unavailable. The retained viewers were women at 1 site. Overall, 36 of 108 adaptive choices matched the request. With a usable reading, 36 of 51 matched, or 71%. A match means the next scene’s pilot-rated disgust moved in the requested direction. Only 51 of the 108 choices had usable readings. The 71% rate excludes all choices without usable facial readings. Choices were limited by short reading windows, unusable facial readings, and running out of suitable unused scenes. The paper does not identify an individual cause for every miss. A content check can inspect the authored scenes before anyone watches. It asks whether the current request can be met, and whether that choice leaves enough time and suitable scenes for the next reaction. Only 4 of 35 respondents thought a film had reacted to them. 25 were unsure and 6 said no. Check the decision logs to verify adaptation. Face-responsive films need scenes authored for every reaction. FRAME VR: Facial-Reaction-Adaptive Movie Engine in VR. Swethasree Sribabu, Vishnu Raj, Gouthaman KV, and Manivannan Muniyandi. IIT Madras and Dolby Laboratories.
+      VR headsets can read small facial movements while people watch. Can a film use those movements to choose its next scene? The authors prepared scenes with different pilot-rated disgust levels. The opening and ending stay fixed, while scenes in the middle can change order. Before each film, the headset records a 10-second resting-face baseline for that viewer. The face rule compares later readings with this personal baseline. The rule compares nose wrinkle and upper-lip raise with the viewer’s own baseline. A strong reading asks for a milder unused scene, a weak reading for a stronger one, and an in-between reading for similar intensity. A small recognition model also ran on the headset. It logged expression predictions alongside the film system. The separate face rule chose the scenes. The separate SpontNet corpus contains 5,602 labelled events from 45 people. It was collected using the protocol introduced by the earlier BlendME work. 36 viewers each watched a fixed-order film, a film responding to their own face, and a replay of someone else’s adaptive order. 3 replay sessions used a preset order when a prior replay was unavailable. The retained viewers were women at 1 site. Overall, 36 of 108 adaptive choices matched the request. With a usable reading, 36 of 51 matched, or 71%. A match means the next scene’s pilot-rated disgust moved in the requested direction. Only 51 of the 108 choices had usable readings. The 71% rate excludes all choices without usable facial readings. Choices were limited by short reading windows, unusable facial readings, and running out of suitable unused scenes. The paper does not identify an individual cause for every miss. A content check can inspect the authored scenes before anyone watches. It asks whether the current request can be met, and whether that choice leaves enough time and suitable scenes for the next reaction. Only 4 of 35 respondents thought a film had reacted to them. 25 were unsure and 6 said no. Check the decision logs to verify adaptation. Face-responsive films need scenes authored for every reaction. FRAME VR: Facial-Reaction-Adaptive Movie Engine in VR. Swethasree Sribabu, Vishnu Raj, Gouthaman KV, and Manivannan Muniyandi. IIT Madras and Dolby Laboratories.
      </p>
     </details>
     <p>
@@ -80,7 +80,7 @@
      </li>
     </ul>
     <p>
-     <a data-goatcounter-click="framevr-video-download" href="../../assets/video/framevr/framevr_public_v3_narrated.mp4">
+     <a data-goatcounter-click="framevr-video-download" href="../../assets/video/framevr/framevr_public_v3_patched.mp4">
       Download video
      </a>
     </p>
