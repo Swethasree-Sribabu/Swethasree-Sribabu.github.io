@@ -1,1 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 800 800"><rect width="800" height="800" fill="white"/><g fill="white" stroke="#414b57" stroke-width="3"><rect x="120" y="35" width="560" height="195"/><rect x="120" y="300" width="560" height="195"/><rect x="120" y="565" width="560" height="195"/></g><g fill="none" stroke="#1767ae" stroke-width="5"><path d="M400 240v45m-10-11 10 11 10-11M400 505v45m-10-11 10 11 10-11"/><path d="M160 130h25l13-24 18 47 17-47 17 47 17-23h22"/><circle cx="225" cy="397" r="47"/><path d="m201 397 18 18 34-38"/><rect x="162" y="623" width="126" height="79"/><path d="m211 641 28 22-28 22z"/></g><g font-family="Arial,sans-serif" text-anchor="middle" fill="#20262d" font-size="40"><text x="472" y="125">Face signal</text><text x="472" y="174">on headset</text><text x="472" y="412">Per-viewer rule</text><text x="472" y="676">Next scene</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" role="img" aria-labelledby="title desc">
+  <title id="title">The FRAME VR scene rule</title>
+  <desc id="desc">The headset reads facial motion. A rule compares the reading with the viewer's baseline and requests a milder, similar or stronger next scene.</desc>
+  <rect width="320" height="320" rx="22" fill="#f1f7f6"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M42 75c17-1 26 0 38 0s15-21 25-22 13 40 26 40 15-25 26-25 12 10 24 9 19-2 30-2 49 2 67 0" stroke="#08736f" stroke-width="4"/>
+    <path d="M159 86q-2 14 1 24m-7-7 7 8 7-8" stroke="#425a6b" stroke-width="3"/>
+    <path d="M83 118q73-3 153 0l1 62q-76 4-153 0z" fill="#fff" stroke="#425a6b" stroke-width="2.5"/>
+    <path d="M160 185v33m0-19q-43-2-89 18m89-18q47-2 89 18m-185-10 7 10 10-2m72-5 7 8 7-8m73 5 10 2 6-10" stroke="#08736f" stroke-width="3"/>
+    <path d="M43 259q26 2 57 0m31 0q28-2 57 0m31 0q27 2 58 0" stroke="#08736f" stroke-width="2"/>
+  </g>
+  <g fill="#182f42" font-family="Arial, sans-serif" text-anchor="middle">
+    <text x="160" y="37" font-size="26" font-weight="700">Face signal</text>
+    <text x="160" y="146" font-size="21" font-weight="700">Per-viewer rule</text>
+    <text x="160" y="167" font-size="16">Compare to baseline</text>
+    <text x="70" y="248" font-size="21">Milder</text>
+    <text x="160" y="248" font-size="21">Similar</text>
+    <text x="249" y="248" font-size="21">Stronger</text>
+    <text x="160" y="297" font-size="22" font-weight="700">Requested next scene</text>
+  </g>
+</svg>

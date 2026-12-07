@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="robots" content="noindex,nofollow">
+  <title>Smoothing weakened brief local facial motion | Swethasree Sribabu</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <main class="page" id="main" tabindex="-1">
+    <nav class="top-nav" aria-label="Primary"><a href="../../" data-goatcounter-click="return-home">Back to homepage</a></nav>
+    <article class="project-page">
+      <h1>Smoothing weakened brief local facial motion</h1>
+      <p><cite>GS-LK</cite> identifies sensitivity to camera calibration and proposes future tracking from handheld captures. I used registered Ava-256 geometry to test how smoothing affects brief local motion in 177 windows from 39 held-out people. On clean inputs, the fit retained 65.3% of local contrast without smoothing and 25.9% with standard smoothing, and my peak-aware alternative failed the noise-error target with synthetic noise.</p>
+      <video class="project-video" aria-label="Smoothing weakened brief local facial motion" controls playsinline preload="metadata" poster="explainer_poster.png" data-video-event="note-jeni-75egiv2he3xr">
+        <source src="explainer.mp4" type="video/mp4">
+        <a href="explainer.mp4" data-goatcounter-click="note-video-download">Download the video</a>
+      </video>
+      <details class="video-transcript">
+        <summary>Text and visual description of the silent video</summary>
+        <ul class="key-facts">
+          <li>Problem — Casual handheld tracking is a future direction in GS-LK. This test asks what smoothing does to brief local face motion.</li>
+          <li>Method — Fit separate groups for the shape bank, tuning and testing. Compare standard smoothing with an alternative that relaxes smoothing near detected peaks.</li>
+          <li>Result — Clean-input contrast retention fell from 65.3% to 25.9% with standard smoothing. The alternative failed the synthetic noise-error criterion and performed similarly to weaker uniform smoothing.</li>
+          <li>Next question — Test measured tracking noise and motion timing in real captures.</li>
+        </ul>
+      </details>
+      <figure>
+        <img src="email_figure_min.png" alt="In 177 clean-input windows from 39 people, local contrast retention was 65.3% without smoothing and 25.9% with standard smoothing.">
+      </figure>
+    </article>
+  </main>
+  <script defer src="../../site-analytics.js"></script>
+  <script data-goatcounter="https://swethasree.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>

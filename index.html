@@ -119,13 +119,13 @@
      </article>
      <article class="paper" data-work="face-models" id="face-models">
       <figure class="paper-media">
-       <img alt="Generic open FLAME model illustration of neutral, small and large expressions; not a research result" aria-describedby="flame-caption" height="160" loading="lazy" src="assets/research/face-models.png" width="160"/>
-       <figcaption id="flame-caption">
-        Illustration with the open FLAME model, not a research result
+       <img alt="Published FLINCH Figure 2 close-ups: subtle eyelid RMS error is 0.095 mm for PCA versus 0.051 mm for FLINCH in the illustrated frame" aria-describedby="flinch-caption" height="160" loading="lazy" src="assets/research/flinch-eyelid.jpg" width="160"/>
+       <figcaption id="flinch-caption">
+        Subtle eyelid example from Figure 2
        </figcaption>
       </figure>
       <div class="paper-info">
-       <a class="papertitle" data-goatcounter-click="flinch-paper" href="https://arxiv.org/abs/2611.38189">
+       <a class="papertitle" data-goatcounter-click="project-flinch" href="flinch/">
         FLINCH: Preserving Subtle to Large Facial Expressions in 3D Face Models
        </a>
        <div class="paper-role">
@@ -140,11 +140,15 @@
         </em>
        </div>
        <p class="paper-desc">
-        I built separate PCA libraries for four levels of expression intensity. On FaMoS, this cut reconstruction error on frames with low-intensity facial cues by 53% against a single PCA model using the same data and 70 parameters per frame, plus FLINCH's choice of library.
+        I built separate PCA libraries for four levels of expression intensity. On FaMoS, this cut squared reconstruction error on frames with low-intensity facial cues in the Subtle band by 53% against a single PCA model trained on the same data. Both used 70 parameters per frame, plus a two-bit library choice for FLINCH.
        </p>
        <div class="paper-links">
         <a data-goatcounter-click="flinch-paper" href="https://arxiv.org/abs/2611.38189">
          arXiv:2611.38189
+        </a>
+        ·
+        <a data-goatcounter-click="project-flinch" href="flinch/">
+         Video &amp; project
         </a>
        </div>
       </div>
@@ -154,7 +158,7 @@
      </h3>
      <article class="paper" data-work="adaptive-cinema" id="adaptive-cinema">
       <div class="paper-media">
-       <img alt="FRAME VR schematic: face signal on headset, per-viewer rule, next scene" height="160" loading="lazy" src="assets/research/adaptive-cinema.svg" width="160"/>
+       <img alt="FRAME VR schematic: compare the headset face signal with the viewer’s baseline to request a milder, similar or stronger scene" height="160" loading="lazy" src="assets/research/adaptive-cinema.svg" width="160"/>
       </div>
       <div class="paper-info">
        <a class="papertitle" data-goatcounter-click="project-framevr" href="framevr/">
@@ -187,7 +191,7 @@
      </article>
      <article class="paper" data-work="aria-capture" id="aria-capture">
       <div class="paper-media">
-       <img alt="Multi-Wearer Synchronized Egocentric Capture with Project Aria Gen 2 Glasses. Flat schematic of five generic wearers with glasses contributing to a shared scene" height="160" loading="lazy" src="assets/research/aria-capture.svg" width="160"/>
+       <img alt="Aria capture schematic: five wearers’ recording streams align on a shared timeline" height="160" loading="lazy" src="assets/research/aria-capture.svg" width="160"/>
       </div>
       <div class="paper-info">
        <span class="papertitle">
@@ -369,17 +373,6 @@
      <a data-goatcounter-click="template-source" href="https://github.com/jonbarron/jonbarron_website">
       Website template from Jon Barron
      </a>
-    </p>
-    <p class="model-credit">
-     Model illustration: FLAME 2023 Open by Li et al., Max Planck Institute for Intelligent Systems (adapted),
-     <a data-goatcounter-click="cc-by-4-0" href="https://creativecommons.org/licenses/by/4.0/">
-      CC BY 4.0
-     </a>
-     .
-     <a data-goatcounter-click="model-source" href="https://flame.is.tue.mpg.de/">
-      Model source
-     </a>
-     .
     </p>
    </footer>
   </main>

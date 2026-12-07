@@ -71,11 +71,8 @@ figcaption { color:#555; margin-top:12px; }
 .paper-media video { display:block; background:#f1f1f1; }
 
 .paper-media img { object-fit:contain; }
-.model-credit { max-width:75ch; }
 
 .project-page figure img { max-height:480px; object-fit:contain; }
-
-.model-credit a { text-decoration:underline; text-underline-offset:2px; }
 
 .paper-media { margin:0; }
 .paper-media figcaption { font-size:12px; line-height:1.4; margin:6px 0 0; }

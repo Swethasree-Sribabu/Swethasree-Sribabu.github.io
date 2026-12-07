@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="description" content="FLINCH uses four expression libraries to preserve small movements in 3D face models. Watch the explainer and read the arXiv paper.">
+  <title>FLINCH: Preserving Subtle to Large Facial Expressions in 3D Face Models | Swethasree Sribabu</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <main class="page" id="main" tabindex="-1">
+    <nav class="top-nav" aria-label="Primary">
+      <a href="../#research" data-goatcounter-click="return-research">Research</a>
+      <a href="../#projects" data-goatcounter-click="return-projects">Projects</a>
+      <a href="../assets/Swethasree_Sribabu_CV.pdf" data-goatcounter-click="cv-download">CV</a>
+    </nav>
+    <article class="project-page">
+      <h1 data-read-event="open-project-flinch">FLINCH: Preserving Subtle to Large Facial Expressions in 3D Face Models</h1>
+      <p>When a 3D face model uses one set of shapes for every expression, larger movements can dominate the fit and small cues can get lost. I built separate PCA libraries for four levels of expression intensity. On FaMoS, this cut squared reconstruction error by 53% on low-intensity facial cues in the Subtle band versus a single PCA model trained on the same data, with 70 parameters per frame in both models and a two-bit library choice for FLINCH.</p>
+      <video class="project-video" aria-label="FLINCH project explainer" controls playsinline preload="metadata" poster="../assets/video/flinch/poster.jpg" data-video-event="flinch">
+        <source src="../assets/video/flinch/flinch_public_explainer.mp4" type="video/mp4">
+        <a href="../assets/video/flinch/flinch_public_explainer.mp4" data-goatcounter-click="flinch-video-download">Download the video</a>
+      </video>
+      <details class="video-transcript">
+        <summary>Text and visual description of the silent video</summary>
+        <ul class="key-facts">
+          <li>A Subtle and a Large example from the published paper show how far facial expressions can differ in size. When one model is fitted across all movements, larger ones can dominate the fit.</li>
+          <li>Four 3D face renders illustrate the Subtle, Mild, Moderate and Large intensity bands. They span 0.1–0.3, 0.3–1, 1–3 and over 3 mm of RMS movement from neutral. FLINCH fits the input geometry with each library and stores the best-fitting 70 parameters plus a two-bit library index.</li>
+          <li>Two eyelid error maps from Figure 2 show one Subtle example. RMS eyelid error is 0.095 mm with PCA and 0.051 mm with FLINCH.</li>
+          <li>A zero-based bar chart compares whole-face squared error on the FaMoS Subtle test frames. With PCA normalized to 100, FLINCH is 47.4. The result comes from 20 held-out people. The paper reports a smaller improvement in the Mild band.</li>
+          <li>Closing card credits the authors and the arXiv paper. The results measure geometry given 3D input. Image and headset input require a tracker, and viewer perception remains untested.</li>
+        </ul>
+      </details>
+      <p><a href="https://arxiv.org/abs/2611.38189" data-goatcounter-click="flinch-paper">Paper (arXiv:2611.38189)</a></p>
+      <h2>Key facts</h2>
+      <ul class="key-facts">
+        <li>FLINCH groups training shapes by how far the face moves from neutral: Subtle, Mild, Moderate and Large.</li>
+        <li>Each frame uses the library that best fits its 3D input. The stored library index takes two bits and decoding stays linear.</li>
+        <li>At 70 parameters, FaMoS squared error fell 53% in the Subtle band and 26% in the Mild band, with no measurable change in the Large band.</li>
+      </ul>
+      <p><a href="../assets/video/flinch/flinch_public_explainer.mp4" data-goatcounter-click="flinch-video-download">Download video</a></p>
+    </article>
+    <footer class="footer">
+      <p>Swethasree Sribabu, Vishnu Raj, Gouthaman KV and Manivannan Muniyandi. arXiv preprint, 2026.</p>
+      <p>The benchmark measures 3D reconstruction given input face geometry. Image or headset input requires a tracker. Viewer judgments remain untested.</p>
+      <p><a href="https://github.com/jonbarron/jonbarron_website" data-goatcounter-click="template-source">Website template from Jon Barron</a></p>
+    </footer>
+  </main>
+  <script defer src="../site-analytics.js"></script>
+  <script data-goatcounter="https://swethasree.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>
