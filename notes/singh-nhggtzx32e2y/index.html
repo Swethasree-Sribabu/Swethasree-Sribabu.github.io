@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light">
   <meta name="robots" content="noindex,nofollow">
-  <title>Local controls keep tiny face edits local | Swethasree Sribabu</title>
+  <title>What regional learning adds beyond a mask | Swethasree Sribabu</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="../../style.css">
 </head>
@@ -14,24 +14,24 @@
   <main class="page" id="main" tabindex="-1">
     <nav class="top-nav" aria-label="Primary"><a href="../../" data-goatcounter-click="return-home">Back to homepage</a></nav>
     <article class="project-page">
-      <h1>Local controls keep tiny face edits local</h1>
-      <p><cite>Animatomy</cite> identifies a trade-off between coordinating facial muscles and keeping edits local. I learned smoothly localized controls and tested matched tiny edits on 176 people held out from their respective fits. In pooled neutral-start edits, skin motion outside the target region fell 78.8% and strain change away from the target fell 99.5% versus global PCA, with realism still untested.</p>
-      <video class="project-video" aria-label="Local controls keep tiny face edits local" controls playsinline preload="metadata" poster="explainer_poster.png" data-video-event="note-singh-nhggtzx32e2y">
+      <h1>What regional learning adds beyond a mask</h1>
+      <p>In a pilot of neutral 1× edits on 176 held-out Ava participants, regional learning reduced already small movements in the mask’s falloff zone by 9% versus rank-matched global PCA trained on the same Subtle frames and given the same mask, with similar pooled strain on the other curves. I’d next test upper-face and lip recombination on held-out speech with synchronized audio and blinded animator ratings.</p>
+      <figure>
+        <img src="email_figure_min.png" alt="Four faces compare neutral, global PCA, masked global PCA, and local modes. RMS movement outside the cheek outline was 0.026245, 0.006139, and 0.004421 estimated mm for the three edits.">
+        <figcaption>Earlier static example of one held-out right-cheek edit, with displacement enlarged 50×. The video also draws on earlier static results.</figcaption>
+      </figure>
+      <video class="project-video" aria-label="What regional learning adds beyond a mask video explainer" controls playsinline preload="metadata" poster="explainer_poster.png" data-video-event="note-singh-nhggtzx32e2y">
         <source src="explainer.mp4" type="video/mp4">
         <a href="explainer.mp4" data-goatcounter-click="note-video-download">Download the video</a>
       </video>
       <details class="video-transcript">
         <summary>Text and visual description of the silent video</summary>
         <ul class="key-facts">
-          <li>Problem — Coordinate motion across the face while keeping one intended change local.</li>
-          <li>Method — Apply the same small positive edit targets with global PCA and with smoothly masked regional bases. Local support restricts far-away movement.</li>
-          <li>Result — Pooled neutral-start skin spread fell from 0.007447 to 0.001576 estimated mm. Strain change away from the target also fell. Masking alone reduced both measures in a separate check.</li>
-          <li>Next question — Test moving faces and whether artists and viewers find the edits realistic.</li>
+          <li>The opening outlines the right-cheek target and marks the two surface curves in gold. A matched view compares the unedited face with three fits at true scale and then at 50× displacement.</li>
+          <li>The magnified replay shows most of the reduction in motion outside the outlined region after the mask is applied. The video charts earlier pooled static results across 176 held-out people and flags the lack of a clear strain gain over masking for the chin edit.</li>
+          <li>In the Round 2 neutral 1× comparison, the additional falloff reduction from regional learning was about 0.00052 estimated mm and strain rose for the chin edit. In a separate nine-person mixing pilot, lip spill went down versus direct blending while fidelity to the upper-face donor declined. Lip sync and perceived quality remain untested.</li>
         </ul>
       </details>
-      <figure>
-        <img src="email_figure_min.png" alt="One illustrated edit at 50× geometry magnification; outside-region skin spread is 0.0194 estimated mm for global PCA and 0.0044 for local controls.">
-      </figure>
     </article>
   </main>
   <script defer src="../../site-analytics.js"></script>

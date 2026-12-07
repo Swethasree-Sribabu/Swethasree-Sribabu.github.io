@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light">
   <meta name="robots" content="noindex,nofollow">
-  <title>Lower eye and brow error, mixed mouth results | Swethasree Sribabu</title>
+  <title>Where reconstruction error may change expression intensity | Swethasree Sribabu</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="../../style.css">
 </head>
@@ -14,24 +14,23 @@
   <main class="page" id="main" tabindex="-1">
     <nav class="top-nav" aria-label="Primary"><a href="../../" data-goatcounter-click="return-home">Back to homepage</a></nav>
     <article class="project-page">
-      <h1>Lower eye and brow error, mixed mouth results</h1>
-      <p><cite>Reality Check</cite> calls for richer facial animation to test its effect on gesture ratings. I compared FLINCH and PCA reconstructions of 12 deliberately selected Ava-256 events, each from a person excluded from the fit. FLINCH lowered mean eye and brow reconstruction error by 16.5%, while PCA was closer at the mouth in 7 of 12 events, with viewer perception still untested.</p>
-      <video class="project-video" aria-label="Lower eye and brow error, mixed mouth results" controls playsinline preload="metadata" poster="explainer_poster.png" data-video-event="note-mcdonnell-43nq33xhc3m9">
+      <h1>Where reconstruction error may change expression intensity</h1>
+      <p>Building on your work on avatar expression intensity, I’d like to test whether moving the same amount of reconstruction error from the mouth to the eyes and brows changes how strongly viewers read an expression in motion. In a computational pilot, FLINCH reduced eye and brow shape error by 12.8% and increased mouth error by 0.4% across 159 frames, with each performer excluded from training the models used for their frames. I’ve prepared 12 blinded pairs for two-choice reference matching.</p>
+      <figure>
+        <img src="email_figure_min.png" alt="Eye and brow close-ups compare source geometry with FLINCH and PCA at peak expression. The FLINCH and PCA RMS errors in this example are 0.1082 and 0.1485 estimated mm, and the maps use the same unamplified scale.">
+        <figcaption>The geometry pilot covers 21 people. The still magnifies reconstruction error 8× and the clips use synthetic timing on one generic face. Viewer detection and perceived intensity remain unmeasured.</figcaption>
+      </figure>
+      <video class="project-video" aria-label="Where reconstruction error may change expression intensity video explainer" controls playsinline preload="metadata" poster="explainer_poster.png" data-video-event="note-mcdonnell-43nq33xhc3m9">
         <source src="explainer.mp4" type="video/mp4">
         <a href="explainer.mp4" data-goatcounter-click="note-video-download">Download the video</a>
       </video>
       <details class="video-transcript">
         <summary>Text and visual description of the silent video</summary>
         <ul class="key-facts">
-          <li>Problem — Whether richer facial animation changes gesture ratings remains open.</li>
-          <li>Method — Fit both methods to the same reference with 70 active parameters. FLINCH uses a source-guided choice and stores more shapes. The example animation uses synthetic timing.</li>
-          <li>Result — FLINCH lowered mean eye and brow error and won 11 of 12 such comparisons. PCA won 7 of 12 mouth comparisons, while FLINCH had slightly lower mean mouth error.</li>
-          <li>Next question — Test which regional differences viewers detect and then test gesture judgments with body motion and speech held fixed.</li>
+          <li>The video opens with the source and two fits at true scale, then compares close-ups and shared-scale error maps for two held-out examples. The magnified replays show differences near the upper lid and inner corner.</li>
+          <li>Across all 159 frames, the eye and brow gain was about 0.013 estimated mm. Both fits use 70 active controls. FLINCH selects its branch from full source geometry and stores 271 decoder columns to PCA’s 70.</li>
         </ul>
       </details>
-      <figure>
-        <img src="email_figure_min.png" alt="Eye and brow mean error was 16.5% lower with FLINCH; PCA had lower mouth error in seven of twelve events, while FLINCH had slightly lower mean mouth error.">
-      </figure>
     </article>
   </main>
   <script defer src="../../site-analytics.js"></script>

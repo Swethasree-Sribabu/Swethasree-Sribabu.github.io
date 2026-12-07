@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light">
   <meta name="robots" content="noindex,nofollow">
-  <title>Rig-adapted shapes fit subtle motion better | Swethasree Sribabu</title>
+  <title>Which small facial cues survive headset tracking? | Swethasree Sribabu</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="../../style.css">
 </head>
@@ -14,24 +14,23 @@
   <main class="page" id="main" tabindex="-1">
     <nav class="top-nav" aria-label="Primary"><a href="../../" data-goatcounter-click="return-home">Back to homepage</a></nav>
     <article class="project-page">
-      <h1>Rig-adapted shapes fit subtle motion better</h1>
-      <p><cite>SuperHead</cite> reports that its one-expression test had trouble with new expressions. I compared two 103-direction shape spaces on 19 subtle BlendME rig-replay events from 12 held-out people. Best-fit squared motion error dropped from 25.3% with fixed FLAME shapes to 0.06% with rig-adapted shapes, a capacity test using reference geometry with real-face recovery and live rendering still untested.</p>
-      <video class="project-video" aria-label="Rig-adapted shapes fit subtle motion better" controls playsinline preload="metadata" poster="explainer_poster.png" data-video-event="note-delatorre-buye45uyaymy">
+      <h1>Which small facial cues survive headset tracking?</h1>
+      <p>In FLINCH, we measured 9% lower regional RMS error than FLAME 2023 on 22 spontaneous 4D scan clips from 12 people, using 70 parameters. I’d like to pair Quest Pro with synchronized stereo lip-corner capture on 32 held-out wearers, then test in a blinded study which cues survive SuperHead upsampling, retargeting and rendering.</p>
+      <figure>
+        <img src="email_figure_min.png" alt="Three panels show the rig target and two best-fit residual maps. Mean squared-displacement error was 25.3% for fixed FLAME and 0.06% for rig-adapted shapes across 19 subtle events from 12 people.">
+        <figcaption>Exploratory rig replay with 103 directions per fit. Both fits use target geometry and the adapted basis shares the target’s rig family. Geometry is magnified 5× and error colors use actual distances.</figcaption>
+      </figure>
+      <video class="project-video" aria-label="Which small facial cues survive headset tracking? video explainer" controls playsinline preload="metadata" poster="explainer_poster.png" data-video-event="note-delatorre-buye45uyaymy">
         <source src="explainer.mp4" type="video/mp4">
         <a href="explainer.mp4" data-goatcounter-click="note-video-download">Download the video</a>
       </video>
       <details class="video-transcript">
         <summary>Text and visual description of the silent video</summary>
         <ul class="key-facts">
-          <li>Problem — One-expression training limited coverage in a SuperHead ablation.</li>
-          <li>Method — Give both spaces the best possible fit to the same held-out rig motion. Learn the adapted directions on other people.</li>
-          <li>Result — Squared rig-motion error was 25.3% for fixed FLAME and 0.06% for the adapted space. The experiment leaves sensor loss unmeasured.</li>
-          <li>Next question — Collect a synchronized face reference and test a conversion and renderer that can use the adapted space.</li>
+          <li>Two held-out rig replays compare fixed FLAME and a rig-adapted basis. The first opens at true scale and then enlarges motion 5×. Shared-scale residual maps show the strongest mismatch near the eyelid in the illustrated peaks.</li>
+          <li>The adapted directions were learned from other people, and both methods fit the recorded rig target. The replay leaves skin motion, tracker accuracy and viewer detection unmeasured. The planned stereo test targets lip corners.</li>
         </ul>
       </details>
-      <figure>
-        <img src="email_figure_min.png" alt="Best-fit squared rig motion error using 103 directions each: 25.3% for fixed FLAME and 0.06% for rig-adapted shapes.">
-      </figure>
     </article>
   </main>
   <script defer src="../../site-analytics.js"></script>

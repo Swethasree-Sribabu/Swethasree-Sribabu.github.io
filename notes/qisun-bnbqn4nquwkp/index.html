@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light">
   <meta name="robots" content="noindex,nofollow">
-  <title>16-bit rounding preserves small face-control changes | Swethasree Sribabu</title>
+  <title>Head turns and brief facial cues in VR | Swethasree Sribabu</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="../../style.css">
 </head>
@@ -14,24 +14,24 @@
   <main class="page" id="main" tabindex="-1">
     <nav class="top-nav" aria-label="Primary"><a href="../../" data-goatcounter-click="return-home">Back to homepage</a></nav>
     <article class="project-page">
-      <h1>16-bit rounding preserves small face-control changes</h1>
-      <p><cite>Object Motion in Dynamic Environments</cite> finds that testing combinations of conditions would require too many trials. I isolated rounding in recorded BlendME face controls and compared 8-bit with 16-bit precision. In 20 low-amplitude events from 11 previously studied people at quarter strength, trajectory error fell from 91.1% to 0.50%, with viewer perception still untested.</p>
-      <video class="project-video" aria-label="16-bit rounding preserves small face-control changes" controls playsinline preload="metadata" poster="explainer_poster.png" data-video-event="note-qisun-bnbqn4nquwkp">
+      <h1>Head turns and brief facial cues in VR</h1>
+      <p>Your object-motion study’s discussion of cross-conditions motivated me to test whether head turns and causal smoothing jointly change the smallest facial cue viewers can detect in VR, and whether those thresholds can guide avatar streaming. In an offline pilot on the 20 smallest recorded BlendME events from 11 previously analyzed wearers, native-strength rounding gave 27.0% normalized tracker-coefficient error at 8 bits and 1.93% at 12 bits. I’d measure detection thresholds in a calibrated headset with held-out source wearers, replicate on a second avatar, and test whether those thresholds can guide bitrate and smoothing choices.</p>
+      <figure>
+        <img src="email_figure_min.png" alt="Four bit depths are illustrated on the same face at 80× displacement. The figure gives 27.0% normalized error at 8 bits and 0.130% at 16 bits for the 20 smallest native-strength events.">
+        <figcaption id="video-cue">The figure compares tracker coefficients from previously analyzed recordings. The head-turn comparison starts at 0:21 in the video.</figcaption>
+      </figure>
+      <video aria-describedby="video-cue" class="project-video" aria-label="Head turns and brief facial cues in VR video explainer" controls playsinline preload="metadata" poster="explainer_poster.png" data-video-event="note-qisun-bnbqn4nquwkp">
         <source src="explainer.mp4" type="video/mp4">
         <a href="explainer.mp4" data-goatcounter-click="note-video-download">Download the video</a>
       </video>
       <details class="video-transcript">
         <summary>Text and visual description of the silent video</summary>
         <ul class="key-facts">
-          <li>Problem — The paper proposes smaller studies to isolate interactions among conditions.</li>
-          <li>Method — Compare rounding precision on recorded face controls. The example curve illustrates the effect of rounding.</li>
-          <li>Result — Trajectory error was 91.1% at 8-bit and 0.50% at 16-bit for the quarter-strength subgroup. The units are error relative to reference peak change.</li>
-          <li>Next question — Test whether head yaw and smoothing change detection of small facial movements in VR.</li>
+          <li>Two recorded events play at native speed on the same generic avatar. The first event then replays at one-tenth speed with 80× facial displacement. The colors represent original distances.</li>
+          <li>At 0:21, still-head and turning-head pairs each compare a moving face with a face held at onset. Both faces in a pair follow the same head trajectory.</li>
+          <li>The video illustrates all four bit depths and charts the 8-bit and 16-bit results. The Round 2 offline sweep also measured the 12-bit aggregate in the page text. Tracker noise, viewer thresholds, wire bitrate and face-to-photon latency remain unmeasured.</li>
         </ul>
       </details>
-      <figure>
-        <img src="email_figure_min.png" alt="Quarter-strength signals in the lowest-amplitude quarter had 91.1% trajectory error after 8-bit rounding and 0.50% after 16-bit rounding, relative to peak change.">
-      </figure>
     </article>
   </main>
   <script defer src="../../site-analytics.js"></script>
