@@ -28,9 +28,9 @@
       <p>Brief facial cues, such as a quick brow raise, move the face by a fraction of a millimetre. I want to measure how large such a cue must be for a viewer to detect it on an avatar in a headset, and whether this threshold changes when the avatar&rsquo;s head turns.</p>
 
       <h2 id="result" data-track="section-result">1. How rounding the tracking data changes a brief cue</h2>
-      <img class="note-hero-img" data-track="figure-replay" src="replay_still.jpg" alt="The same recorded cue replayed at 8 bits and 12 bits. Colour highlights where the face moves; the 8-bit replay shows more change around the brows and eyelids.">
-      <p class="key"><strong>Colour highlights where the face moves.</strong> Motion is enlarged 24 times so the difference is visible.</p>
-      <p>I replayed the 20 smallest cues recorded in BlendME with Quest Pro face tracking, after rounding the tracking values to fewer bits. Relative to each cue&rsquo;s peak change, the average error was 27% at 8 bits and 1.93% at 12 bits. At 8 bits, most of the change appears around the brows and eyelids.</p><p>Error in the tracking values is not the same as what a viewer sees. Depending on the cue and the viewing conditions, a small error may be invisible and a larger one may be obvious.</p>
+      <img class="note-hero-img" data-track="figure-replay" src="replay_error_chart.png" alt="Bar chart of replay error on the 20 smallest BlendME cues: 27% at 8 bits, 7.05% at 10 bits, 1.93% at 12 bits and 0.13% at 16 bits, with face-data rates from 23.5 to 47.0 kilobits per second.">
+      <p class="key"><strong>Lower is better.</strong> Each bar is the average error after rounding the tracking values to that many bits.</p>
+      <p>I replayed the 20 smallest cues recorded in BlendME with Quest Pro face tracking, after rounding the tracking values to fewer bits. Relative to each cue&rsquo;s peak change, the average error was 27% at 8 bits, 7.05% at 10 bits, 1.93% at 12 bits and 0.13% at 16 bits. At 8 bits, most of the change appears around the brows and eyelids.</p><p>Error in the tracking values is not the same as what a viewer sees. Depending on the cue and the viewing conditions, a small error may be invisible and a larger one may be obvious.</p>
 
       <h2 id="next" data-track="section-next">Next step</h2>
       <p>In a headset, I would show viewers two replays and ask which one contained the cue. I would compare still and turning heads, with and without smoothing, and find the lowest data rate at which the cue is still detected as often as in the original.</p>
