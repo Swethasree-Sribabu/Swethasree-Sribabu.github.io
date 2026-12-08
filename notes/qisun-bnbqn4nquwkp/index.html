@@ -5,36 +5,53 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light">
   <meta name="robots" content="noindex,nofollow">
-  <title>How small can a facial cue get before viewers miss it in VR? | Swethasree Sribabu</title>
+  <title>Two small experiments on Animatomy and Model See Model Do | Swethasree Sribabu</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="../../style.css">
+  <style>
+    .page{max-width:1120px!important;padding-left:24px;padding-right:24px}
+    .note-page h1{margin-top:2rem}
+    .note-page h2{margin-top:2.5rem;font-size:1.35rem}
+    .note-page img,.note-page video{width:100%;height:auto;border-radius:8px;display:block}
+    .note-hero-still{display:none}
+    @media (prefers-reduced-motion:reduce){.note-hero{display:none}.note-hero-still{display:block}}
+    .key{background:#eef6f5;border-left:4px solid #138a7e;padding:.6rem .9rem;border-radius:4px;margin:1rem 0}
+    .scope{color:#55606b;font-size:.95em}
+    figure{margin:1.25rem 0}
+  </style>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
   <main class="page" id="main" tabindex="-1">
-    <nav class="top-nav" aria-label="Primary"><a href="../../" data-goatcounter-click="return-home">Back to homepage</a></nav>
     <article class="project-page note-page">
-      <h1>How small can a facial cue get before viewers miss it in VR?</h1>
-      <p>I took the 20 smallest expressions recorded in BlendME and replayed the face-tracking values using different numbers of bits. At 8 bits, the cues lost 27% of their signal. At 12 bits, they lost under 2%. I’d next measure what viewers can detect in a headset and see whether head turns or smoothing change that threshold. That could help a streamed avatar spend its bandwidth on cues people notice.</p>
-      <figure>
-        <img src="email_figure_min.png" alt="Four faces show the same cue at four levels of tracking precision, with the movement enlarged. The chart compares signal loss at 8 and 16 bits.">
-        <figcaption>This figure shows the 8-bit and 16-bit results with the facial motion enlarged.</figcaption>
-      </figure>
-      <video class="project-video note-video" width="1280" height="806" style="--caption-background:#162a3a" aria-label="How small can a facial cue get before viewers miss it in VR? video explainer" controls playsinline preload="metadata" poster="explainer_poster.png" data-video-event="note-qisun-bnbqn4nquwkp">
-        <source src="explainer.mp4" type="video/mp4">
-        <a href="explainer.mp4" data-goatcounter-click="note-video-download">Download the video</a>
-      </video>
-      <details class="video-transcript">
-        <summary>Text and visual description of the silent video</summary>
-        <ul class="key-facts">
-          <li>Two recorded cues play at their original speed on the same avatar. The first cue then plays slowly with the motion enlarged so the differences are easier to see.</li>
-          <li>At 0:21, the video shows each cue with the head still and with the head turning. Within each pair, one face shows the cue and the other stays at its starting expression.</li>
-          <li>The video shows signal loss at different levels of precision. The headset study would measure which differences viewers can see.</li>
-        </ul>
-      </details>
+      <h1>Can viewers detect a brief facial cue on a VR avatar?</h1>
+      <p>Brief facial cues, such as a quick brow raise, move the face by a fraction of a millimetre. I want to measure how large such a cue must be for a viewer to detect it on an avatar in a headset, and whether this threshold changes when the avatar&rsquo;s head turns.</p>
+
+      <h2 id="result" data-track="section-result">1. How rounding the tracking data changes a brief cue</h2>
+      <video class="note-hero" disablepictureinpicture oncontextmenu="return false;" autoplay muted loop playsinline preload="auto" poster="hero_poster.jpg" aria-label="Can viewers detect a brief facial cue on a VR avatar?"><source src="hero.mp4" type="video/mp4"></video>
+      <img class="note-hero-still" src="hero_poster.jpg" alt="Can viewers detect a brief facial cue on a VR avatar?">
+      <p class="key"><strong>Colour highlights where the face moves.</strong> Motion is enlarged 24 times and slowed to one tenth of real speed.</p>
+      <p>I replayed the 20 smallest cues recorded in BlendME with Quest Pro face tracking, after rounding the tracking values to fewer bits. Relative to each cue&rsquo;s peak change, the average error was 27% at 8 bits and 1.93% at 12 bits. At 8 bits, most of the change appears around the brows and eyelids.</p><p>Error in the tracking values is not the same as what a viewer sees. Depending on the cue and the viewing conditions, a small error may be invisible and a larger one may be obvious.</p>
+      <figure><img data-track="figure" src="figure.png" alt="Figure summarizing the result and the proposed study."></figure>
+
+      <h2 id="next" data-track="section-next">Next step</h2>
+      <p>In a headset, I would show viewers two replays and ask which one contained the cue. I would compare still and turning heads, with and without smoothing, and find the lowest data rate at which the cue is still detected as often as in the original.</p>
+      <p class="scope">Scope: an offline replay of recordings I had already analyzed. Viewer detection and live streaming have not been tested.</p>
     </article>
   </main>
   <script defer src="../../site-analytics.js"></script>
   <script data-goatcounter="https://swethasree.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+  <script>
+  (()=>{const P='qisun',q=[],s=new Set();
+  const send=()=>{const g=window.goatcounter;if(!g||typeof g.count!=='function')return;while(q.length){const [p,t]=q.shift();try{g.count({path:p,title:t,event:true})}catch(e){q.unshift([p,t]);return}}};
+  const ev=(k,t)=>{const p='note-'+P+'-'+k;if(s.has(p))return;s.add(p);q.push([p,t]);send()};
+  const gc=document.querySelector('script[data-goatcounter]');if(gc)gc.addEventListener('load',send);setInterval(send,3000);
+  const sc=()=>{const h=document.documentElement,max=h.scrollHeight-h.clientHeight;const pct=max>0?(h.scrollTop||document.body.scrollTop)/max*100:100;for(const m of [25,50,75,100])if(pct>=m-1)ev('scroll-'+m,P+': scrolled '+m+'%')};
+  addEventListener('scroll',sc,{passive:true});
+  let vis=0;setInterval(()=>{if(document.visibilityState==='visible'){vis+=5;for(const m of [15,30,60,120,300,600])if(vis>=m)ev('time-'+m+'s',P+': '+m+'s on page')}},5000);
+  if('IntersectionObserver' in window){const o=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting&&e.intersectionRatio>=.5){ev(e.target.dataset.track,P+': saw '+e.target.dataset.track)}},{threshold:[.5]});document.querySelectorAll('[data-track]').forEach(n=>o.observe(n))}
+  document.querySelectorAll('details').forEach(d=>d.addEventListener('toggle',()=>{if(d.open)ev('transcript-open',P+': opened video description')}));
+  })();
+  </script>
 </body>
 </html>

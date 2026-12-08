@@ -5,35 +5,53 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light">
   <meta name="robots" content="noindex,nofollow">
-  <title>Can LoRAvatar keep brief facial expressions through smoothing? | Swethasree Sribabu</title>
+  <title>Two small experiments on Animatomy and Model See Model Do | Swethasree Sribabu</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="../../style.css">
+  <style>
+    .page{max-width:1120px!important;padding-left:24px;padding-right:24px}
+    .note-page h1{margin-top:2rem}
+    .note-page h2{margin-top:2.5rem;font-size:1.35rem}
+    .note-page img,.note-page video{width:100%;height:auto;border-radius:8px;display:block}
+    .note-hero-still{display:none}
+    @media (prefers-reduced-motion:reduce){.note-hero{display:none}.note-hero-still{display:block}}
+    .key{background:#eef6f5;border-left:4px solid #138a7e;padding:.6rem .9rem;border-radius:4px;margin:1rem 0}
+    .scope{color:#55606b;font-size:.95em}
+    figure{margin:1.25rem 0}
+  </style>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
   <main class="page" id="main" tabindex="-1">
-    <nav class="top-nav" aria-label="Primary"><a href="../../" data-goatcounter-click="return-home">Back to homepage</a></nav>
     <article class="project-page note-page">
-      <h1>Can LoRAvatar keep brief facial expressions through smoothing?</h1>
-      <p>I added simulated tracking noise to 18 brief expressions from BlendME to test the kind of smoothing that keeps avatars steady. At the moment each expression originally peaked, smoothing removed about a quarter (25%) of the motion. The new peak came about 28 ms later on average. I’d test this in your LoRAvatar personalization pipeline with new participants and ask viewers who don’t know which version they’re watching to identify the cues.</p>
-      <figure>
-        <img src="email_figure_min.png" alt="Three versions of the same avatar show one brief expression. The timing plot marks the headset recording’s peak and the later peaks after two smoothing methods.">
-        <figcaption>This example shows when the expression peaks before and after smoothing, with the face movement enlarged.</figcaption>
-      </figure>
-      <video class="project-video note-video" width="1920" height="1210" style="--caption-background:#172c3a" aria-label="Can LoRAvatar keep brief facial expressions through smoothing? video explainer" controls playsinline preload="metadata" poster="explainer_poster.png" data-video-event="note-samaras-pzd6qc2nyvfi">
-        <source src="explainer.mp4" type="video/mp4">
-        <a href="explainer.mp4" data-goatcounter-click="note-video-download">Download the video</a>
-      </video>
-      <details class="video-transcript">
-        <summary>Text and visual description of the silent video</summary>
-        <ul class="key-facts">
-          <li>A brief expression plays at its original speed and again more slowly with the movement enlarged. The chart shows the original peak and the two later peaks after smoothing.</li>
-          <li>The closing card uses an earlier setup for one of the smoothing methods. The result above measures the loss at the original peak.</li>
-        </ul>
-      </details>
+      <h1>Can a personalized avatar stay steady and still show brief expressions?</h1>
+      <p>Your registers paper suggests tracking 3D face parameters across frames. I wanted to know what happens to a quick reaction when an avatar is smoothed to stay steady, and whether tracking across frames could help it come through.</p>
+
+      <h2 id="result" data-track="section-result">1. What smoothing does to a brief expression</h2>
+      <video class="note-hero" disablepictureinpicture oncontextmenu="return false;" autoplay muted loop playsinline preload="auto" poster="hero_poster.jpg" aria-label="Can a personalized avatar stay steady and still show brief expressions?"><source src="hero.mp4" type="video/mp4"></video>
+      <img class="note-hero-still" src="hero_poster.jpg" alt="Can a personalized avatar stay steady and still show brief expressions?">
+      <p class="key"><strong>Solid line: no added smoothing. Dashed line: after exponential moving-average (EMA) smoothing.</strong> Motion on the faces is enlarged 20 times.</p>
+      <p>I added simulated tracking noise to 18 brief expressions from BlendME and smoothed them. On average, about a quarter (25%) of the motion was missing at the moment the expression originally peaked, and the smoothed motion reached its own peak about 28 ms later.</p>
+      <figure><img data-track="figure" src="figure.png" alt="Figure summarizing the result and the proposed study."></figure>
+
+      <h2 id="next" data-track="section-next">Next step</h2>
+      <p>I would test this in LoRAvatar with new participants, recording with a camera and a headset in sync. I would compare versions that are equally steady and equally responsive, and ask viewers what they saw without telling them which version they were watching.</p>
+      <p class="scope">Scope: the pilot used a shared avatar driven by headset data that the headset had already smoothed. Whether viewers notice the difference has not been tested.</p>
     </article>
   </main>
   <script defer src="../../site-analytics.js"></script>
   <script data-goatcounter="https://swethasree.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+  <script>
+  (()=>{const P='samaras',q=[],s=new Set();
+  const send=()=>{const g=window.goatcounter;if(!g||typeof g.count!=='function')return;while(q.length){const [p,t]=q.shift();try{g.count({path:p,title:t,event:true})}catch(e){q.unshift([p,t]);return}}};
+  const ev=(k,t)=>{const p='note-'+P+'-'+k;if(s.has(p))return;s.add(p);q.push([p,t]);send()};
+  const gc=document.querySelector('script[data-goatcounter]');if(gc)gc.addEventListener('load',send);setInterval(send,3000);
+  const sc=()=>{const h=document.documentElement,max=h.scrollHeight-h.clientHeight;const pct=max>0?(h.scrollTop||document.body.scrollTop)/max*100:100;for(const m of [25,50,75,100])if(pct>=m-1)ev('scroll-'+m,P+': scrolled '+m+'%')};
+  addEventListener('scroll',sc,{passive:true});
+  let vis=0;setInterval(()=>{if(document.visibilityState==='visible'){vis+=5;for(const m of [15,30,60,120,300,600])if(vis>=m)ev('time-'+m+'s',P+': '+m+'s on page')}},5000);
+  if('IntersectionObserver' in window){const o=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting&&e.intersectionRatio>=.5){ev(e.target.dataset.track,P+': saw '+e.target.dataset.track)}},{threshold:[.5]});document.querySelectorAll('[data-track]').forEach(n=>o.observe(n))}
+  document.querySelectorAll('details').forEach(d=>d.addEventListener('toggle',()=>{if(d.open)ev('transcript-open',P+': opened video description')}));
+  })();
+  </script>
 </body>
 </html>

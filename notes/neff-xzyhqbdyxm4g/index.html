@@ -5,35 +5,53 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light">
   <meta name="robots" content="noindex,nofollow">
-  <title>Can restoring shoulder motion bring avatar energy ratings closer to motion capture? | Swethasree Sribabu</title>
+  <title>Two small experiments on Animatomy and Model See Model Do | Swethasree Sribabu</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="../../style.css">
+  <style>
+    .page{max-width:1120px!important;padding-left:24px;padding-right:24px}
+    .note-page h1{margin-top:2rem}
+    .note-page h2{margin-top:2.5rem;font-size:1.35rem}
+    .note-page img,.note-page video{width:100%;height:auto;border-radius:8px;display:block}
+    .note-hero-still{display:none}
+    @media (prefers-reduced-motion:reduce){.note-hero{display:none}.note-hero-still{display:block}}
+    .key{background:#eef6f5;border-left:4px solid #138a7e;padding:.6rem .9rem;border-radius:4px;margin:1rem 0}
+    .scope{color:#55606b;font-size:.95em}
+    figure{margin:1.25rem 0}
+  </style>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
   <main class="page" id="main" tabindex="-1">
-    <nav class="top-nav" aria-label="Primary"><a href="../../" data-goatcounter-click="return-home">Back to homepage</a></nav>
     <article class="project-page note-page">
-      <h1>Can restoring shoulder motion bring avatar energy ratings closer to motion capture?</h1>
-      <p>I’d use your Energetic–Tired clips to test whether putting shoulder motion back into a headset-tracked avatar changes how energetic it looks. I’d compare raw headset tracking with two restored versions. One restores shoulder motion in sync with the performance. The other adds the same amount of motion at a different time. I’d test on performers kept out of training and compare viewers’ energy ratings with their ratings of the motion-capture reference. I’d ask about naturalness separately.</p>
-      <figure>
-        <img src="email_figure_min.png" alt="Two views compare the left shoulder from motion capture with the motion estimated from the headset. The shoulder movement and the path of its tip are enlarged.">
-        <figcaption>One illustrative second from Tired.</figcaption>
-      </figure>
-      <video class="project-video note-video" width="1920" height="1210" style="--caption-background:#132a3a" aria-label="Can restoring shoulder motion bring avatar energy ratings closer to motion capture? video explainer" controls playsinline preload="metadata" poster="explainer_poster.png" data-video-event="note-neff-xzyhqbdyxm4g">
-        <source src="explainer.mp4" type="video/mp4">
-        <a href="explainer.mp4" data-goatcounter-click="note-video-download">Download the video</a>
-      </video>
-      <details class="video-transcript">
-        <summary>Text and visual description of the silent video</summary>
-        <ul class="key-facts">
-          <li>The same figure shows raw headset tracking alongside the motion-capture reference. One recorded second plays at quarter speed, first at actual scale and then with the shoulder motion enlarged.</li>
-          <li>The examples show how the comparison changes with the chosen moment and clip length. The restoration and viewer ratings are part of the proposed study.</li>
-        </ul>
-      </details>
+      <h1>Can restoring shoulder motion help an avatar convey a performer&rsquo;s energy?</h1>
+      <p>If a headset changes how a shoulder moves, the performer may come across as more or less energetic. I started from your Energetic and Tired clips to find a shoulder movement I could test.</p>
+
+      <h2 id="result" data-track="section-result">1. Where the headset and motion capture disagree</h2>
+      <video class="note-hero" disablepictureinpicture oncontextmenu="return false;" autoplay muted loop playsinline preload="auto" poster="hero_poster.jpg" aria-label="Can restoring shoulder motion help an avatar convey a performer&rsquo;s energy?"><source src="hero.mp4" type="video/mp4"></video>
+      <img class="note-hero-still" src="hero_poster.jpg" alt="Can restoring shoulder motion help an avatar convey a performer&rsquo;s energy?">
+      <p class="key"><strong>The gold marker follows the right shoulder</strong> on the same avatar in both views. Shoulder motion is enlarged 4 times and shown at quarter speed.</p>
+      <p>In one second of the Energetic clip, the headset tracker showed a much larger swing in the right shoulder than motion capture did. Among the small shoulder movements I compared in four selected performances, this was the largest mismatch.</p>
+      <figure><img data-track="figure" src="figure.png" alt="Figure summarizing the result and the proposed study."></figure>
+
+      <h2 id="next" data-track="section-next">Next step</h2>
+      <p>I would record new performers with a headset and motion capture in sync. Viewers would see raw tracking, shoulder motion restored in time, and the same amount of motion added slightly earlier or later. I would compare their energy ratings with ratings for the motion-capture version, and ask about naturalness separately.</p>
+      <p class="scope">Scope: four selected performances. The capture delay between the two systems is unknown, and no viewer test has been run.</p>
     </article>
   </main>
   <script defer src="../../site-analytics.js"></script>
   <script data-goatcounter="https://swethasree.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+  <script>
+  (()=>{const P='neff',q=[],s=new Set();
+  const send=()=>{const g=window.goatcounter;if(!g||typeof g.count!=='function')return;while(q.length){const [p,t]=q.shift();try{g.count({path:p,title:t,event:true})}catch(e){q.unshift([p,t]);return}}};
+  const ev=(k,t)=>{const p='note-'+P+'-'+k;if(s.has(p))return;s.add(p);q.push([p,t]);send()};
+  const gc=document.querySelector('script[data-goatcounter]');if(gc)gc.addEventListener('load',send);setInterval(send,3000);
+  const sc=()=>{const h=document.documentElement,max=h.scrollHeight-h.clientHeight;const pct=max>0?(h.scrollTop||document.body.scrollTop)/max*100:100;for(const m of [25,50,75,100])if(pct>=m-1)ev('scroll-'+m,P+': scrolled '+m+'%')};
+  addEventListener('scroll',sc,{passive:true});
+  let vis=0;setInterval(()=>{if(document.visibilityState==='visible'){vis+=5;for(const m of [15,30,60,120,300,600])if(vis>=m)ev('time-'+m+'s',P+': '+m+'s on page')}},5000);
+  if('IntersectionObserver' in window){const o=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting&&e.intersectionRatio>=.5){ev(e.target.dataset.track,P+': saw '+e.target.dataset.track)}},{threshold:[.5]});document.querySelectorAll('[data-track]').forEach(n=>o.observe(n))}
+  document.querySelectorAll('details').forEach(d=>d.addEventListener('toggle',()=>{if(d.open)ev('transcript-open',P+': opened video description')}));
+  })();
+  </script>
 </body>
 </html>
