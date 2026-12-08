@@ -27,20 +27,20 @@
       <h1>Two small experiments inspired by Animatomy and Model See Model Do</h1>
       <p>Both experiments ask one question: when an animator edits one part of the face, does the rest of the face keep its motion?</p>
 
-      <h2>1. Model See Model Do: borrowing the brows without disturbing speech</h2>
-      <video class="note-hero" autoplay muted loop playsinline preload="auto" poster="hero_poster.jpg" aria-label="The same speech frames shown three ways: the speech source, a direct blend and a regional edit. Teal marks unwanted lip movement, which is smaller with the regional edit." data-video-event="note-singh-hero"><source src="hero.mp4" type="video/mp4"></video>
+      <h2 id="msmd" data-track="section-msmd">1. Model See Model Do: borrowing the brows without disturbing speech</h2>
+      <video class="note-hero" autoplay muted loop playsinline preload="auto" poster="hero_poster.jpg" aria-label="The same speech frames shown three ways: the speech source, a direct blend and a regional edit. Teal marks unwanted lip movement, which is smaller with the regional edit."><source src="hero.mp4" type="video/mp4"></video>
       <img class="note-hero-still" src="hero_poster.jpg" alt="The same speech frame shown three ways. Teal marks unwanted lip movement, which is smaller with the regional edit.">
       <p class="key"><strong>Teal shows unwanted lip movement:</strong> how far the lips moved from the original speech after the brow edit. Less teal is better.</p>
       <p>Model See Model Do suggests taking upper-face motion from one example and lip motion from another. I tested a simple version on 3D face geometry of people speaking. A brow raise from one clip was combined with a sentence from another clip of the same person (in the video, &ldquo;Approach your interview with statuesque composure&rdquo;).</p>
       <p>A direct blend also moved the lips. Controls learned only for the upper face moved them less: unwanted lip movement fell from 0.48 to 0.37 mm on average, across nine people not used in training. The borrowed brow movement was also weaker. This trade-off is the question I want to study next.</p>
-      <figure><img src="fig_msmd.png" alt="One speech moment shown as the source, a direct blend and a regional edit, at actual scale. Teal marks unwanted lip movement; there is less teal with the regional edit."><figcaption>One speech moment, shown three ways at actual scale.</figcaption></figure>
+      <figure><img data-track="figure-msmd" src="fig_msmd.png" alt="One speech moment shown as the source, a direct blend and a regional edit, at actual scale. Teal marks unwanted lip movement; there is less teal with the regional edit."><figcaption>One speech moment, shown three ways at actual scale.</figcaption></figure>
 
-      <h2>2. Animatomy: keeping a local edit local</h2>
+      <h2 id="animatomy" data-track="section-animatomy">2. Animatomy: keeping a local edit local</h2>
       <p>Animatomy notes that localized edits are difficult when the face model links the whole face together. I placed two curves on the right cheek, following the idea of Animatomy&rsquo;s muscle curves, and made the same cheek edit with three models.</p>
       <p>A single whole-face PCA model moved almost the entire face. Restricting it to the cheek removed most of this movement. Controls learned for the cheek reduced it further, to about six times less than whole-face PCA (0.0044 vs 0.0262 mm outside the outline). Most of the gain comes from the restriction itself, so the learned controls still need to show their value on moving faces.</p>
-      <figure><img src="fig_animatomy.png" alt="A right-cheek edit with global PCA, masked PCA and a regional edit. Teal shows skin that moved outside the outlined region; global PCA spreads across the whole face."><figcaption>Teal shows skin that moved outside the outlined region. Cheek motion enlarged &times;50 so it is visible.</figcaption></figure>
+      <figure><img data-track="figure-animatomy" src="fig_animatomy.png" alt="A right-cheek edit with global PCA, masked PCA and a regional edit. Teal shows skin that moved outside the outlined region; global PCA spreads across the whole face."><figcaption>Teal shows skin that moved outside the outlined region. Cheek motion enlarged &times;50 so it is visible.</figcaption></figure>
 
-      <h2>Next step</h2>
+      <h2 id="next" data-track="section-next">Next step</h2>
       <p>Next, I would record speech with synchronized audio and borrow the same amount of expression with each method. I would check that the lips still close on &ldquo;p&rdquo; and &ldquo;b&rdquo; sounds, and ask animators to compare the clips without knowing which method made each one. The goal is a control that lets artists edit one part of the face while preserving low-intensity expressions and lip sync.</p>
       <p class="scope">Scope: both are small pilots on 3D face geometry, using a generic face model and hand-placed curves, not Animatomy&rsquo;s rig. Lip sync and perceived quality have not been tested.</p>
 
@@ -58,5 +58,17 @@
   </main>
   <script defer src="../../site-analytics.js"></script>
   <script data-goatcounter="https://swethasree.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+  <script>
+  (()=>{const P='singh',q=[],s=new Set();
+  const send=()=>{const g=window.goatcounter;if(!g||typeof g.count!=='function')return;while(q.length){const [p,t]=q.shift();try{g.count({path:p,title:t,event:true})}catch(e){q.unshift([p,t]);return}}};
+  const ev=(k,t)=>{const p='note-'+P+'-'+k;if(s.has(p))return;s.add(p);q.push([p,t]);send()};
+  const gc=document.querySelector('script[data-goatcounter]');if(gc)gc.addEventListener('load',send);setInterval(send,3000);
+  const sc=()=>{const h=document.documentElement,max=h.scrollHeight-h.clientHeight;const pct=max>0?(h.scrollTop||document.body.scrollTop)/max*100:100;for(const m of [25,50,75,100])if(pct>=m-1)ev('scroll-'+m,P+': scrolled '+m+'%')};
+  addEventListener('scroll',sc,{passive:true});
+  let vis=0;setInterval(()=>{if(document.visibilityState==='visible'){vis+=5;for(const m of [15,30,60,120,300,600])if(vis>=m)ev('time-'+m+'s',P+': '+m+'s on page')}},5000);
+  if('IntersectionObserver' in window){const o=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting&&e.intersectionRatio>=.5){ev(e.target.dataset.track,P+': saw '+e.target.dataset.track)}},{threshold:[.5]});document.querySelectorAll('[data-track]').forEach(n=>o.observe(n))}
+  document.querySelectorAll('details').forEach(d=>d.addEventListener('toggle',()=>{if(d.open)ev('transcript-open',P+': opened video description')}));
+  })();
+  </script>
 </body>
 </html>
