@@ -28,7 +28,7 @@
       <p>Both experiments ask one question: when an animator edits one part of the face, does the rest of the face keep its motion?</p>
 
       <h2 id="msmd" data-track="section-msmd">1. Model See Model Do: borrowing the brows without disturbing speech</h2>
-      <video class="note-hero" autoplay muted loop playsinline preload="auto" poster="hero_poster.jpg" aria-label="The same speech frames shown three ways: the speech source, a direct blend and a regional edit. Teal marks unwanted lip movement, which is smaller with the regional edit."><source src="hero.mp4" type="video/mp4"></video>
+      <video class="note-hero" disablepictureinpicture oncontextmenu="return false;" autoplay muted loop playsinline preload="auto" poster="hero_poster.jpg" aria-label="The same speech frames shown three ways: the speech source, a direct blend and a regional edit. Teal marks unwanted lip movement, which is smaller with the regional edit."><source src="hero.mp4" type="video/mp4"></video>
       <img class="note-hero-still" src="hero_poster.jpg" alt="The same speech frame shown three ways. Teal marks unwanted lip movement, which is smaller with the regional edit.">
       <p class="key"><strong>Teal shows unwanted lip movement:</strong> how far the lips moved from the original speech after the brow edit. Less teal is better.</p>
       <p>Model See Model Do suggests taking upper-face motion from one example and lip motion from another. I tested a simple version on 3D face geometry of people speaking. A brow raise from one clip was combined with a sentence from another clip of the same person (in the video, &ldquo;Approach your interview with statuesque composure&rdquo;).</p>
@@ -44,7 +44,7 @@
       <p>Next, I would record speech with synchronized audio and borrow the same amount of expression with each method. I would check that the lips still close on &ldquo;p&rdquo; and &ldquo;b&rdquo; sounds, and ask animators to compare the clips without knowing which method made each one. The goal is a control that lets artists edit one part of the face while preserving low-intensity expressions and lip sync.</p>
       <p class="scope">Scope: both are small pilots on 3D face geometry, using a generic face model and hand-placed curves, not Animatomy&rsquo;s rig. Lip sync and perceived quality have not been tested.</p>
 
-      <video class="project-video note-video" width="1440" height="1080" controls playsinline preload="metadata" poster="explainer_poster.jpg" aria-label="42-second silent explainer of the brow experiment" data-video-event="note-singh-nhggtzx32e2y">
+      <video class="project-video note-video" controlslist="nodownload noremoteplayback" disablepictureinpicture oncontextmenu="return false;" width="1440" height="1080" controls playsinline preload="metadata" poster="explainer_poster.jpg" aria-label="42-second silent explainer of the brow experiment" data-video-event="note-singh-nhggtzx32e2y">
         <source src="explainer.mp4" type="video/mp4">
       </video>
       <details class="video-transcript">
