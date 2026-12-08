@@ -31,11 +31,11 @@
       <video class="note-hero" disablepictureinpicture oncontextmenu="return false;" autoplay muted loop playsinline preload="auto" poster="hero_poster.jpg" aria-label="A brief eyelid event replayed from Quest Pro controls on a face rig, fitted with fixed FLAME and with rig-adapted shapes. Orange marks the mismatch around the eyelid."><source src="hero.mp4" type="video/mp4"></video>
       <img class="note-hero-still" src="hero_poster.jpg" alt="A brief eyelid event fitted with fixed FLAME and with rig-adapted shapes. Orange marks the mismatch around the eyelid.">
       <p class="key"><strong>Orange shows the mismatch:</strong> how far the fitted face is from the headset-driven target. Less orange is better.</p>
-      <p>I replayed brief eyelid and brow events from BlendME, recorded with Quest Pro face tracking, on a face rig. I then fitted two expression models to each frame, both with 103 shape directions. On 19 subtle events from 12 people not used in fitting, fixed FLAME left 25.3% of the rig motion as error. Shapes adapted to the rig left 0.06%. Most of the FLAME error was around the eyes.</p>
-      <p>The adapted shapes come from the same rig family as the target, so part of this gap is expected. The useful part is where the error sits: around the eyes, where small cues live.</p>
+      <p>I replayed brief eyelid and brow events from BlendME, recorded with Quest Pro face tracking, on a face rig. I then fitted two expression models to each frame, both with 103 shape directions. On 19 subtle events from 12 held-out people, fixed FLAME left 25.3% of the rig motion as error, and shapes adapted to the rig left 0.06%.</p>
+      <p>The adapted shapes come from the same rig family as the target, so part of this gap is expected. The more informative result is where the FLAME error appears: mostly around the eyes, where many brief cues occur.</p>
 
       <h2 id="scans" data-track="section-scans">2. FLINCH on spontaneous 3D face scans</h2>
-      <p>On 22 spontaneous microexpression clips from 12 people (4DME), FLINCH had 9% lower regional error than FLAME 2023 at 70 parameters (0.153 vs 0.167 mm), and lower error for all 12 people.</p>
+      <p>On 22 spontaneous microexpression clips from 12 people in the 4DME dataset, FLINCH had 9% lower regional error than FLAME 2023 at 70 parameters (0.153 vs 0.167 mm), and lower error for all 12 people.</p>
       <figure><img data-track="figure-scans-next" src="fig_scans_next.png" alt="Left: FLINCH has 0.153 mm and FLAME 2023 0.167 mm mean regional error on 22 spontaneous clips from 12 people. Right: the proposed study, with two cameras in sync with Quest Pro, measuring at tracking, SuperHead enhancement and final rendering, followed by a blinded viewer test."><figcaption>Left: the scan result. Right: where I would measure next.</figcaption></figure>
 
       <h2 id="next" data-track="section-next">Next step</h2>
