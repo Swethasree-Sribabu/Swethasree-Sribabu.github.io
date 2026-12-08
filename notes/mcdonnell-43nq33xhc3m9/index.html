@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light">
   <meta name="robots" content="noindex,nofollow">
-  <title>Where reconstruction error may change expression intensity | Swethasree Sribabu</title>
+  <title>Does the location of a small shape error change how strong an expression looks? | Swethasree Sribabu</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="../../style.css">
 </head>
@@ -13,22 +13,22 @@
   <a class="skip-link" href="#main">Skip to content</a>
   <main class="page" id="main" tabindex="-1">
     <nav class="top-nav" aria-label="Primary"><a href="../../" data-goatcounter-click="return-home">Back to homepage</a></nav>
-    <article class="project-page">
-      <h1>Where reconstruction error may change expression intensity</h1>
-      <p>Building on your work on avatar expression intensity, I’d like to test whether moving the same amount of reconstruction error from the mouth to the eyes and brows changes how strongly viewers read an expression in motion. In a computational pilot, FLINCH reduced eye and brow shape error by 12.8% and increased mouth error by 0.4% across 159 frames, with each performer excluded from training the models used for their frames. I’ve prepared 12 blinded pairs for two-choice reference matching.</p>
+    <article class="project-page note-page">
+      <h1>Does the location of a small shape error change how strong an expression looks?</h1>
+      <p>I’d like to keep the amount of shape error fixed and move it from the mouth to the eyes and brows. Would viewers then read a moving expression as stronger or weaker? In a computer-based pilot across 159 frames, FLINCH reduced eye and brow shape error by 12.8% and increased mouth error by 0.4%. The models used for each performer’s frames were trained without that performer. I’ve prepared 12 pairs so viewers can choose which clip better matches the reference without knowing which method made it.</p>
       <figure>
-        <img src="email_figure_min.png" alt="Eye and brow close-ups compare source geometry with FLINCH and PCA at peak expression. The FLINCH and PCA RMS errors in this example are 0.1082 and 0.1485 estimated mm, and the maps use the same unamplified scale.">
-        <figcaption>The geometry pilot covers 21 people. The still magnifies reconstruction error 8× and the clips use synthetic timing on one generic face. Viewer detection and perceived intensity remain unmeasured.</figcaption>
+        <img src="email_figure_min.png" alt="Close-ups show the original eye and brow shape and two reconstructions at the expression’s peak. On the shared color scale, FLINCH has less error around the eyelid in this example.">
+        <figcaption>This close-up compares shape error at the eyes and brows. Viewer ratings are the next step.</figcaption>
       </figure>
-      <video class="project-video" aria-label="Where reconstruction error may change expression intensity video explainer" controls playsinline preload="metadata" poster="explainer_poster.png" data-video-event="note-mcdonnell-43nq33xhc3m9">
+      <video class="project-video note-video" width="1920" height="1210" style="--caption-background:#142c38" aria-label="Does the location of a small shape error change how strong an expression looks? video explainer" controls playsinline preload="metadata" poster="explainer_poster.png" data-video-event="note-mcdonnell-43nq33xhc3m9">
         <source src="explainer.mp4" type="video/mp4">
         <a href="explainer.mp4" data-goatcounter-click="note-video-download">Download the video</a>
       </video>
       <details class="video-transcript">
         <summary>Text and visual description of the silent video</summary>
         <ul class="key-facts">
-          <li>The video opens with the source and two fits at true scale, then compares close-ups and shared-scale error maps for two held-out examples. The magnified replays show differences near the upper lid and inner corner.</li>
-          <li>Across all 159 frames, the eye and brow gain was about 0.013 estimated mm. Both fits use 70 active controls. FLINCH selects its branch from full source geometry and stores 271 decoder columns to PCA’s 70.</li>
+          <li>The video compares the original face shape and two reconstructions. Close-ups and color maps show where the shapes differ, especially near the upper lid and inner eye corner.</li>
+          <li>The example clips use simulated timing on one generic face. The pilot measured shape error, and the prepared pairs will let viewers judge which reconstruction looks closer to the reference.</li>
         </ul>
       </details>
     </article>

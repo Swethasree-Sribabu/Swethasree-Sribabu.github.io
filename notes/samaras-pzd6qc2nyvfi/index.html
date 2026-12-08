@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light">
   <meta name="robots" content="noindex,nofollow">
-  <title>How smoothing changes brief facial cues | Swethasree Sribabu</title>
+  <title>Can LoRAvatar keep brief facial expressions through smoothing? | Swethasree Sribabu</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="../../style.css">
 </head>
@@ -13,22 +13,22 @@
   <a class="skip-link" href="#main">Skip to content</a>
   <main class="page" id="main" tabindex="-1">
     <nav class="top-nav" aria-label="Primary"><a href="../../" data-goatcounter-click="return-home">Back to homepage</a></nav>
-    <article class="project-page">
-      <h1>How smoothing changes brief facial cues</h1>
-      <p>Your registers paper’s proposal to track 3D face parameters across frames prompted me to ask whether that approach could help viewers detect brief expressions in LoRAvatar at matched jitter and display latency. In a BlendME pilot with synthetic noise added to the headset’s already-smoothed output, added exponential smoothing lowered the peak by 17% and shifted it 28 ms later on average within the annotated windows for 18 brief cues from nine previously studied people held out of tuning. I’d like to test that directly in your personalization pipeline on new participants, using synchronized reference capture and a blinded viewer study.</p>
+    <article class="project-page note-page">
+      <h1>Can LoRAvatar keep brief facial expressions through smoothing?</h1>
+      <p>I added simulated tracking noise to 18 brief expressions from BlendME to test the kind of smoothing that keeps avatars steady. At the moment each expression originally peaked, smoothing removed about a quarter (25%) of the motion. The new peak came about 28 ms later on average. I’d test this in your LoRAvatar personalization pipeline with new participants and ask viewers who don’t know which version they’re watching to identify the cues.</p>
       <figure>
-        <img src="email_figure_min.png" alt="The median-loss cue is plotted for the original SDK output, exponential smoothing and one-euro smoothing. Both added filters peaked 20 ms later in this example, which uses clean traces and 20× motion in the face renders.">
-        <figcaption>The 25.1% deficit is the amplitude missing at the original SDK peak in the synthetic-noise analysis.</figcaption>
+        <img src="email_figure_min.png" alt="Three versions of the same avatar show one brief expression. The timing plot marks the headset recording’s peak and the later peaks after two smoothing methods.">
+        <figcaption>This example shows when the expression peaks before and after smoothing, with the face movement enlarged.</figcaption>
       </figure>
-      <video class="project-video" aria-label="How smoothing changes brief facial cues video explainer" controls playsinline preload="metadata" poster="explainer_poster.png" data-video-event="note-samaras-pzd6qc2nyvfi">
+      <video class="project-video note-video" width="1920" height="1210" style="--caption-background:#172c3a" aria-label="Can LoRAvatar keep brief facial expressions through smoothing? video explainer" controls playsinline preload="metadata" poster="explainer_poster.png" data-video-event="note-samaras-pzd6qc2nyvfi">
         <source src="explainer.mp4" type="video/mp4">
         <a href="explainer.mp4" data-goatcounter-click="note-video-download">Download the video</a>
       </video>
       <details class="video-transcript">
         <summary>Text and visual description of the silent video</summary>
         <ul class="key-facts">
-          <li>A 124 ms cue drives one avatar at native speed, then at one-tenth speed with 20× motion. The plot marks the original SDK peak and the two later filter peaks on the same time axis.</li>
-          <li>The video’s end card uses the earlier one-euro calibration. In the Round 2 analysis, the one-euro filter missed the pooled jitter-equivalence criterion. The timing and loss estimates depend on the search window, and viewer visibility remains untested.</li>
+          <li>A brief expression plays at its original speed and again more slowly with the movement enlarged. The chart shows the original peak and the two later peaks after smoothing.</li>
+          <li>The closing card uses an earlier setup for one of the smoothing methods. The result above measures the loss at the original peak.</li>
         </ul>
       </details>
     </article>

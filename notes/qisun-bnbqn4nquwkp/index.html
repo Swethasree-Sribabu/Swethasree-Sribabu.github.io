@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light">
   <meta name="robots" content="noindex,nofollow">
-  <title>Head turns and brief facial cues in VR | Swethasree Sribabu</title>
+  <title>How small can a facial cue get before viewers miss it in VR? | Swethasree Sribabu</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="../../style.css">
 </head>
@@ -13,23 +13,23 @@
   <a class="skip-link" href="#main">Skip to content</a>
   <main class="page" id="main" tabindex="-1">
     <nav class="top-nav" aria-label="Primary"><a href="../../" data-goatcounter-click="return-home">Back to homepage</a></nav>
-    <article class="project-page">
-      <h1>Head turns and brief facial cues in VR</h1>
-      <p>Your object-motion study’s discussion of cross-conditions motivated me to test whether head turns and causal smoothing jointly change the smallest facial cue viewers can detect in VR, and whether those thresholds can guide avatar streaming. In an offline pilot on the 20 smallest recorded BlendME events from 11 previously analyzed wearers, native-strength rounding gave 27.0% normalized tracker-coefficient error at 8 bits and 1.93% at 12 bits. I’d measure detection thresholds in a calibrated headset with held-out source wearers, replicate on a second avatar, and test whether those thresholds can guide bitrate and smoothing choices.</p>
+    <article class="project-page note-page">
+      <h1>How small can a facial cue get before viewers miss it in VR?</h1>
+      <p>I took the 20 smallest expressions recorded in BlendME and replayed the face-tracking values using different numbers of bits. At 8 bits, the cues lost 27% of their signal. At 12 bits, they lost under 2%. I’d next measure what viewers can detect in a headset and see whether head turns or smoothing change that threshold. That could help a streamed avatar spend its bandwidth on cues people notice.</p>
       <figure>
-        <img src="email_figure_min.png" alt="Four bit depths are illustrated on the same face at 80× displacement. The figure gives 27.0% normalized error at 8 bits and 0.130% at 16 bits for the 20 smallest native-strength events.">
-        <figcaption id="video-cue">The figure compares tracker coefficients from previously analyzed recordings. The head-turn comparison starts at 0:21 in the video.</figcaption>
+        <img src="email_figure_min.png" alt="Four faces show the same cue at four levels of tracking precision, with the movement enlarged. The chart compares signal loss at 8 and 16 bits.">
+        <figcaption>This figure shows the 8-bit and 16-bit results with the facial motion enlarged.</figcaption>
       </figure>
-      <video aria-describedby="video-cue" class="project-video" aria-label="Head turns and brief facial cues in VR video explainer" controls playsinline preload="metadata" poster="explainer_poster.png" data-video-event="note-qisun-bnbqn4nquwkp">
+      <video class="project-video note-video" width="1280" height="806" style="--caption-background:#162a3a" aria-label="How small can a facial cue get before viewers miss it in VR? video explainer" controls playsinline preload="metadata" poster="explainer_poster.png" data-video-event="note-qisun-bnbqn4nquwkp">
         <source src="explainer.mp4" type="video/mp4">
         <a href="explainer.mp4" data-goatcounter-click="note-video-download">Download the video</a>
       </video>
       <details class="video-transcript">
         <summary>Text and visual description of the silent video</summary>
         <ul class="key-facts">
-          <li>Two recorded events play at native speed on the same generic avatar. The first event then replays at one-tenth speed with 80× facial displacement. The colors represent original distances.</li>
-          <li>At 0:21, still-head and turning-head pairs each compare a moving face with a face held at onset. Both faces in a pair follow the same head trajectory.</li>
-          <li>The video illustrates all four bit depths and charts the 8-bit and 16-bit results. The Round 2 offline sweep also measured the 12-bit aggregate in the page text. Tracker noise, viewer thresholds, wire bitrate and face-to-photon latency remain unmeasured.</li>
+          <li>Two recorded cues play at their original speed on the same avatar. The first cue then plays slowly with the motion enlarged so the differences are easier to see.</li>
+          <li>At 0:21, the video shows each cue with the head still and with the head turning. Within each pair, one face shows the cue and the other stays at its starting expression.</li>
+          <li>The video shows signal loss at different levels of precision. The headset study would measure which differences viewers can see.</li>
         </ul>
       </details>
     </article>

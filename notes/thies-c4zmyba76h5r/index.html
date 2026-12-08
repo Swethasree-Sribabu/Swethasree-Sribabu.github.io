@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light">
   <meta name="robots" content="noindex,nofollow">
-  <title>Local bases reduce spill in subtle face edits | Swethasree Sribabu</title>
+  <title>Can a compact avatar keep brief expressions during a live conversation? | Swethasree Sribabu</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="../../style.css">
 </head>
@@ -13,23 +13,22 @@
   <a class="skip-link" href="#main">Skip to content</a>
   <main class="page" id="main" tabindex="-1">
     <nav class="top-nav" aria-label="Primary"><a href="../../" data-goatcounter-click="return-home">Back to homepage</a></nav>
-    <article class="project-page">
-      <h1>Local bases reduce spill in subtle face edits</h1>
-      <p>In a geometry pilot on 176 held-out Ava-256 participants, regional bases reduced unintended motion, while the intensity-banded variants I tested fell behind pooled bases for Subtle edits at the same basis storage. I’d next test tracked, non-neutral edits with a camera-driven bank selector, comparing against GEM and a strong patch baseline at matched memory and latency.</p>
+    <article class="project-page note-page">
+      <h1>Can a compact avatar keep brief expressions during a live conversation?</h1>
+      <p>I tested face edits on scans from 176 Ava-256 participants who were kept out of training. Controls for specific areas reduced unwanted movement elsewhere on the face. For small edits, I compared a shared set of controls with separate sets for different expression strengths. The shared set did better when both used the same amount of storage. I’d next edit expressions captured live and use the camera to choose the controls. I’d compare with GEM and a method that edits small patches of the face, using the same memory and response time.</p>
       <figure>
-        <img src="email_figure_min.png" alt="For one outlined edit, outside-region RMS motion was 0.03787 estimated mm with global PCA, 0.00432 with localized PCA, and 0.00415 with localized FLINCH.">
-        <figcaption>One synthetic edit on a generic mesh, with geometry enlarged 30×. The banked fits in the video use full-face geometry to select a bank.</figcaption>
+        <img src="email_figure_min.png" alt="The same edit appears on three faces. Color outside the outlined area shows more unwanted movement with whole-face controls than with either set of local controls.">
+        <figcaption>One simulated edit shows where the face moves outside the outline. The motion is enlarged.</figcaption>
       </figure>
-      <video class="project-video" aria-label="Local bases reduce spill in subtle face edits video explainer" controls playsinline preload="metadata" poster="explainer_poster.png" data-video-event="note-thies-c4zmyba76h5r">
+      <video class="project-video note-video" width="1920" height="1210" style="--caption-background:#ecf3f3" aria-label="Can a compact avatar keep brief expressions during a live conversation? video explainer" controls playsinline preload="metadata" poster="explainer_poster.png" data-video-event="note-thies-c4zmyba76h5r">
         <source src="explainer.mp4" type="video/mp4">
         <a href="explainer.mp4" data-goatcounter-click="note-video-download">Download the video</a>
       </video>
       <details class="video-transcript">
         <summary>Text and visual description of the silent video</summary>
         <ul class="key-facts">
-          <li>The same edit is shown at true scale and at 30× displacement. A gold outline marks the target, and a shared heatmap shows motion at the original scale. Both localized fits cut spill in this example.</li>
-          <li>In the Subtle-band comparison with global FLINCH, localized FLINCH reduced spill by 93% and raised whole-face reconstruction error by 4.4%. Excluding neutral scripts left 32 people and raised the reconstruction penalty to about 8%.</li>
-          <li>The combined success criterion failed. These synthetic hard-cut edits leave Gaussian appearance and perceptual benefit untested.</li>
+          <li>A gold outline marks the area to edit. The video shows the same edit at actual scale and with the motion enlarged. The colors show how much of the surrounding face moves.</li>
+          <li>Controls for specific areas kept more motion inside the outline. Some versions also made the whole face less accurate. In this test, the methods had the full face shape available to choose their controls.</li>
         </ul>
       </details>
     </article>

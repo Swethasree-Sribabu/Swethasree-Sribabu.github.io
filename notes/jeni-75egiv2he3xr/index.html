@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light">
   <meta name="robots" content="noindex,nofollow">
-  <title>Smoothing weakened brief local facial motion | Swethasree Sribabu</title>
+  <title>Could CoGS-style avatars keep small, fast facial movements? | Swethasree Sribabu</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="../../style.css">
 </head>
@@ -14,23 +14,11 @@
   <main class="page" id="main" tabindex="-1">
     <nav class="top-nav" aria-label="Primary"><a href="../../" data-goatcounter-click="return-home">Back to homepage</a></nav>
     <article class="project-page">
-      <h1>Smoothing weakened brief local facial motion</h1>
-      <p><cite>GS-LK</cite> identifies sensitivity to camera calibration and proposes future tracking from handheld captures. I used registered Ava-256 geometry to test how smoothing affects brief local motion in 177 windows from 39 held-out people. On clean inputs, the fit retained 65.3% of local contrast without smoothing and 25.9% with standard smoothing, and my peak-aware alternative failed the noise-error target with synthetic noise.</p>
-      <video class="project-video" aria-label="Smoothing weakened brief local facial motion" controls playsinline preload="metadata" poster="explainer_poster.png" data-video-event="note-jeni-75egiv2he3xr">
-        <source src="explainer.mp4" type="video/mp4">
-        <a href="explainer.mp4" data-goatcounter-click="note-video-download">Download the video</a>
-      </video>
-      <details class="video-transcript">
-        <summary>Text and visual description of the silent video</summary>
-        <ul class="key-facts">
-          <li>Problem — Casual handheld tracking is a future direction in GS-LK. This test asks what smoothing does to brief local face motion.</li>
-          <li>Method — Fit separate groups for the shape bank, tuning and testing. Compare standard smoothing with an alternative that relaxes smoothing near detected peaks.</li>
-          <li>Result — Clean-input contrast retention fell from 65.3% to 25.9% with standard smoothing. The alternative failed the synthetic noise-error criterion and performed similarly to weaker uniform smoothing.</li>
-          <li>Next question — Test measured tracking noise and motion timing in real captures.</li>
-        </ul>
-      </details>
+      <h1>Could CoGS-style avatars keep small, fast facial movements?</h1>
+      <p>In FLINCH, I learned separate sets of controls for different expression strengths. That cut the error on small expressions by more than half while still using 70 parameters per frame. I also replayed 25 timed BlendME clips from 14 people to see what smoothing does. The smoothed Quest Pro replays kept only about 30% of the movement at the marked peak. The two versions had about the same amount of jitter across the whole face. The PCA version still made the mouth jitter more. I’d next compare two trackers using synchronized face video and have independent observers label the facial movements.</p>
       <figure>
-        <img src="email_figure_min.png" alt="In 177 clean-input windows from 39 people, local contrast retention was 65.3% without smoothing and 25.9% with standard smoothing.">
+        <img src="email_figure_min.png" alt="Three faces show a lip-corner pull from Quest Pro and two smoothed versions. The graph traces the example over time. Across the clips, both smoothed versions kept about 30 percent of the peak movement, and the PCA version produced more mouth jitter.">
+        <figcaption>A lip-corner pull illustrates how both versions change the timing and strength of a brief movement.</figcaption>
       </figure>
     </article>
   </main>

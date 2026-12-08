@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light">
   <meta name="robots" content="noindex,nofollow">
-  <title>Which small facial cues survive headset tracking? | Swethasree Sribabu</title>
+  <title>Which small facial cues survive headset tracking and rendering? | Swethasree Sribabu</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="../../style.css">
 </head>
@@ -13,22 +13,22 @@
   <a class="skip-link" href="#main">Skip to content</a>
   <main class="page" id="main" tabindex="-1">
     <nav class="top-nav" aria-label="Primary"><a href="../../" data-goatcounter-click="return-home">Back to homepage</a></nav>
-    <article class="project-page">
-      <h1>Which small facial cues survive headset tracking?</h1>
-      <p>In FLINCH, we measured 9% lower regional RMS error than FLAME 2023 on 22 spontaneous 4D scan clips from 12 people, using 70 parameters. I’d like to pair Quest Pro with synchronized stereo lip-corner capture on 32 held-out wearers, then test in a blinded study which cues survive SuperHead upsampling, retargeting and rendering.</p>
+    <article class="project-page note-page">
+      <h1>Which small facial cues survive headset tracking and rendering?</h1>
+      <p>On scans of people making spontaneous expressions, FLINCH had 9% lower error across the facial regions we measured than FLAME. In a quick follow-up with small movements recorded by a headset, FLAME left about a quarter of the motion unexplained, mostly around the eyes. I’d pair Quest Pro with two cameras recording in sync. Viewers would look for cues like a quick pull at the mouth corner without knowing which version they’re seeing. I’d check for losses during tracking, while SuperHead adds facial detail, and in the final render.</p>
       <figure>
-        <img src="email_figure_min.png" alt="Three panels show the rig target and two best-fit residual maps. Mean squared-displacement error was 25.3% for fixed FLAME and 0.06% for rig-adapted shapes across 19 subtle events from 12 people.">
-        <figcaption>Exploratory rig replay with 103 directions per fit. Both fits use target geometry and the adapted basis shares the target’s rig family. Geometry is magnified 5× and error colors use actual distances.</figcaption>
+        <img src="email_figure_min.png" alt="A recorded eyelid movement appears beside two color maps. The fixed FLAME fit misses more movement around the eyelid than the fit adapted to the headset’s avatar.">
+        <figcaption>Both models fit the same recorded face shape. The maps show where each fit differs from it.</figcaption>
       </figure>
-      <video class="project-video" aria-label="Which small facial cues survive headset tracking? video explainer" controls playsinline preload="metadata" poster="explainer_poster.png" data-video-event="note-delatorre-buye45uyaymy">
+      <video class="project-video note-video" width="1920" height="1210" style="--caption-background:#0f2a38" aria-label="Which small facial cues survive headset tracking and rendering? video explainer" controls playsinline preload="metadata" poster="explainer_poster.png" data-video-event="note-delatorre-buye45uyaymy">
         <source src="explainer.mp4" type="video/mp4">
         <a href="explainer.mp4" data-goatcounter-click="note-video-download">Download the video</a>
       </video>
       <details class="video-transcript">
         <summary>Text and visual description of the silent video</summary>
         <ul class="key-facts">
-          <li>Two held-out rig replays compare fixed FLAME and a rig-adapted basis. The first opens at true scale and then enlarges motion 5×. Shared-scale residual maps show the strongest mismatch near the eyelid in the illustrated peaks.</li>
-          <li>The adapted directions were learned from other people, and both methods fit the recorded rig target. The replay leaves skin motion, tracker accuracy and viewer detection unmeasured. The planned stereo test targets lip corners.</li>
+          <li>Two headset recordings are replayed on an avatar. The video shows the first example at actual scale and then enlarges the motion. In both examples the largest difference is near the eyelid.</li>
+          <li>Both methods fit the same recorded avatar shape. The proposed camera study would check where the headset and avatar lose motion, and what viewers can see.</li>
         </ul>
       </details>
     </article>

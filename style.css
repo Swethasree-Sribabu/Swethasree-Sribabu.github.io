@@ -82,6 +82,16 @@ figcaption { color:#555; margin-top:12px; }
 .research-note { margin:8px 0; }
 
 .project-video { display:block; width:100%; height:auto; aspect-ratio:16/9; background:#171717; }
+.note-page { container-type:inline-size; }
+.note-video {
+ aspect-ratio:auto;
+ /* Keep room for native controls when the encoded pad scales down. */
+ min-height:calc(56.25cqi + 76px);
+ object-fit:contain;
+ object-position:top;
+ background:var(--caption-background);
+}
+.note-video:fullscreen { min-height:0; object-position:center; }
 .video-note { font-size:14px; color:#555; }
 .key-facts { padding-left:24px; }
 .key-facts li { margin:10px 0; }
