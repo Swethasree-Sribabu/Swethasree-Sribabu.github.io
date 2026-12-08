@@ -19,9 +19,14 @@
     .scope{color:#55606b;font-size:.95em}
     figure{margin:1.25rem 0}
     .note-page p,.note-page h1,.note-page h2,.note-page .key,.note-page figcaption{max-width:46rem}
-    .note-page p{font-size:1.08rem;line-height:1.65}
-    .note-page h1{font-size:2rem;line-height:1.25}
-    .note-page figcaption{font-size:.95rem;color:#55606b}
+    .note-page p,.note-page .key{font-size:18px;line-height:1.65}
+    .note-page h1{font-size:34px;line-height:1.25}
+    .note-page h2{font-size:24px!important}
+    .note-page figcaption{font-size:15px;color:#55606b}
+    .note-page.project-page{max-width:none}
+    .note-page .note-hero-still{display:none}
+    @media (prefers-reduced-motion:reduce){.note-page .note-hero{display:none}.note-page .note-hero-still{display:block}}
+    .note-page figure img{max-height:none}
   </style>
 </head>
 <body>
@@ -36,7 +41,6 @@
       <img class="note-hero-still" src="hero_poster.jpg" alt="Can a personalized avatar stay steady and still show brief expressions?">
       <p class="key"><strong>Solid line: no added smoothing. Dashed line: after exponential moving-average (EMA) smoothing.</strong> Motion on the faces is enlarged 20 times.</p>
       <p>I added simulated tracking noise to 18 brief expressions from BlendME and smoothed them. On average, about a quarter (25%) of the motion was missing at the moment the expression originally peaked, and the smoothed motion reached its own peak about 28 ms later.</p>
-      <figure><img data-track="figure-graph" src="figure_graph.png" alt="Motion over time in one brief expression. The dashed smoothed line peaks lower and about 20 ms later than the solid line with no added smoothing."><figcaption>Solid line: no added smoothing. Dashed line: EMA smoothing. The smoothed motion peaks lower and later.</figcaption></figure>
 
       <h2 id="next" data-track="section-next">Next step</h2>
       <p>I would test this in LoRAvatar with new participants, recording with a camera and a headset in sync. I would compare versions that are equally steady and equally responsive, and ask viewers what they saw without telling them which version they were watching.</p>

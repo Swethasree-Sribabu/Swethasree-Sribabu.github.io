@@ -19,9 +19,14 @@
     .scope{color:#55606b;font-size:.95em}
     figure{margin:1.25rem 0}
     .note-page p,.note-page h1,.note-page h2,.note-page .key,.note-page figcaption{max-width:46rem}
-    .note-page p{font-size:1.08rem;line-height:1.65}
-    .note-page h1{font-size:2rem;line-height:1.25}
-    .note-page figcaption{font-size:.95rem;color:#55606b}
+    .note-page p,.note-page .key{font-size:18px;line-height:1.65}
+    .note-page h1{font-size:34px;line-height:1.25}
+    .note-page h2{font-size:24px!important}
+    .note-page figcaption{font-size:15px;color:#55606b}
+    .note-page.project-page{max-width:none}
+    .note-page .note-hero-still{display:none}
+    @media (prefers-reduced-motion:reduce){.note-page .note-hero{display:none}.note-page .note-hero-still{display:block}}
+    .note-page figure img{max-height:none}
   </style>
 </head>
 <body>
@@ -37,7 +42,6 @@
       <p class="key"><strong>Teal shows unwanted lip movement:</strong> how far the lips moved from the original speech after the brow edit. Less teal is better.</p>
       <p>Model See Model Do suggests taking upper-face motion from one example and lip motion from another. I tested a simple version on 3D face geometry of people speaking. A brow raise from one clip was combined with a sentence from another clip of the same person (in the video, &ldquo;Approach your interview with statuesque composure&rdquo;).</p>
       <p>A direct blend also moved the lips. Controls learned only for the upper face moved them less: unwanted lip movement fell from 0.48 to 0.37 mm on average, across nine people not used in training. The borrowed brow movement was also weaker. This trade-off is the question I want to study next.</p>
-      <figure><img data-track="figure-msmd" src="fig_msmd.png" alt="One speech moment shown as the source, a direct blend and a regional edit, at actual scale. Teal marks unwanted lip movement; there is less teal with the regional edit."><figcaption>One speech moment, shown three ways at actual scale.</figcaption></figure>
 
       <h2 id="animatomy" data-track="section-animatomy">2. Animatomy: keeping a local edit local</h2>
       <p>Animatomy notes that localized edits are difficult when the face model links the whole face together. I placed two curves on the right cheek, following the idea of Animatomy&rsquo;s muscle curves, and made the same cheek edit with three models.</p>
