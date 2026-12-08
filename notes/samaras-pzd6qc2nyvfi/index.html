@@ -33,14 +33,14 @@
   <a class="skip-link" href="#main">Skip to content</a>
   <main class="page" id="main" tabindex="-1">
     <article class="project-page note-page">
-      <h1>Can a personalized avatar stay steady and still show brief expressions?</h1>
-      <p>In LoRAvatar, your NeurIPS 2025 paper on personalizing head avatars with registers, the tracked face parameters are smoothed for stable output, and tracking them across frames is suggested as future work. I wanted to know what this kind of smoothing does to a brief expression, and whether tracking across frames could keep it.</p>
+      <h1>Can a personalized avatar stay steady and still show microexpressions?</h1>
+      <p>In LoRAvatar, your NeurIPS 2025 paper on personalizing head avatars with registers, the tracked face parameters are smoothed for stable output, and tracking them across frames is suggested as future work. I wanted to know what this kind of smoothing does to a microexpression, and whether tracking across frames could keep it.</p>
 
-      <h2 id="result" data-track="section-result">1. What smoothing does to a brief expression</h2>
-      <video class="note-hero" disablepictureinpicture oncontextmenu="return false;" autoplay muted loop playsinline preload="auto" poster="hero_poster.jpg" aria-label="Can a personalized avatar stay steady and still show brief expressions?"><source src="hero.mp4" type="video/mp4"></video>
-      <img class="note-hero-still" src="hero_poster.jpg" alt="Can a personalized avatar stay steady and still show brief expressions?">
+      <h2 id="result" data-track="section-result">1. What smoothing does to a microexpression</h2>
+      <video class="note-hero" disablepictureinpicture oncontextmenu="return false;" autoplay muted loop playsinline preload="auto" poster="hero_poster.jpg" aria-label="Can a personalized avatar stay steady and still show microexpressions?"><source src="hero.mp4" type="video/mp4"></video>
+      <img class="note-hero-still" src="hero_poster.jpg" alt="Can a personalized avatar stay steady and still show microexpressions?">
       <p class="key"><strong>Solid line: no added smoothing. Dashed line: after exponential moving-average (EMA) smoothing.</strong> Motion on the faces is enlarged 20 times.</p>
-      <p>I added simulated tracking noise to 18 brief expressions from BlendME and smoothed them. On average, about a quarter (25%) of the motion was missing at the moment the expression originally peaked, and the smoothed motion reached its own peak about 28 ms later.</p>
+      <p>I added simulated tracking noise to 18 microexpressions from BlendME and smoothed them. On average, about a quarter (25%) of the motion was missing at the moment the expression originally peaked, and the smoothed motion reached its own peak about 28 ms later.</p>
 
       <h2 id="next" data-track="section-next">Next step</h2>
       <p>I would test this in LoRAvatar with new participants, recording with a camera and a headset in sync. I would compare versions that are equally steady and equally responsive, and ask viewers what they saw without telling them which version they were watching.</p>
