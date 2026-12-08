@@ -36,18 +36,18 @@
   <main class="page" id="main" tabindex="-1">
     <article class="project-page note-page">
       <h1>Can restoring shoulder motion help an avatar convey a performer&rsquo;s energy?</h1>
-      <p>If a headset changes how a shoulder moves, the performer may come across as more or less energetic. I started from your Energetic and Tired clips to find a shoulder movement I could test.</p>
+      <p>Small body movements can change how energetic a performer appears. If a headset tracker changes a shoulder movement, the avatar may read as more or less energetic than the performer. I used the Energetic and Tired performances from your benchmark to find a shoulder movement I could test.</p>
 
       <h2 id="result" data-track="section-result">1. Where the headset and motion capture disagree</h2>
       <video class="note-hero" disablepictureinpicture oncontextmenu="return false;" autoplay muted loop playsinline preload="auto" poster="hero_poster.jpg" aria-label="Can restoring shoulder motion help an avatar convey a performer&rsquo;s energy?"><source src="hero.mp4" type="video/mp4"></video>
       <img class="note-hero-still" src="hero_poster.jpg" alt="Can restoring shoulder motion help an avatar convey a performer&rsquo;s energy?">
       <p class="key"><strong>The gold marker follows the right shoulder</strong> on the same avatar in both views. Shoulder motion is enlarged 4 times and shown at quarter speed.</p>
-      <p>In one second of the Energetic clip, the headset tracker showed a much larger swing in the right shoulder than motion capture did. Among the small shoulder movements I compared in four selected performances, this was the largest mismatch.</p>
+      <p>I compared the shoulder direction, relative to the pelvis, between motion capture and two headset trackers. I used 36 low-motion windows from four selected performances. The largest errors were in the right shoulder during the Energetic performance. For headset tracker 1, the error peaked between 2 and 3 seconds, at about 4&deg; RMS. In the video, the headset tracker swings the shoulder more than motion capture does.</p>
 
       <h2 id="next" data-track="section-next">Next step</h2>
       <p>I would record new performers with a headset and motion capture in sync. Viewers would see raw tracking, shoulder motion restored in time, and the same amount of motion added slightly earlier or later. I would compare their energy ratings with ratings for the motion-capture version, and ask about naturalness separately.</p>
       <figure><img data-track="figure-study" src="figure.png" alt="The proposed viewer study: raw headset tracking, shoulder motion restored in time, and the same amount at a different time, compared with full motion capture on energy and naturalness."><figcaption>The proposed viewer study.</figcaption></figure>
-      <p class="scope">Scope: four selected performances. The capture delay between the two systems is unknown, and no viewer test has been run.</p>
+      <p class="scope">Scope: four selected performances. The delay between the two capture systems is not calibrated, and no viewer test has been run.</p>
     </article>
   </main>
   <script defer src="../../site-analytics.js"></script>
