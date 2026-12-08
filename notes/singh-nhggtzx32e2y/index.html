@@ -25,24 +25,24 @@
   <main class="page" id="main" tabindex="-1">
     <article class="project-page note-page">
       <h1>Two small experiments inspired by Animatomy and Model See Model Do</h1>
-      <p>Both ask the same question: when an animator changes one part of a face, can the rest of the performance stay as it was?</p>
+      <p>I loved Animatomy and Model See Model Do, so I tried a small experiment on an open question from each. Both come down to something I care about: when an animator changes one part of a face, does the rest of the performance stay intact?</p>
 
       <h2>1. Model See Model Do: borrowing the brows without disturbing speech</h2>
       <video class="note-hero" autoplay muted loop playsinline preload="auto" poster="hero_poster.jpg" aria-label="The same speech frames shown three ways: the speech source, a direct blend and a regional edit. Teal marks unwanted lip movement, which is smaller with the regional edit." data-video-event="note-singh-hero"><source src="hero.mp4" type="video/mp4"></video>
       <img class="note-hero-still" src="hero_poster.jpg" alt="The same speech frame shown three ways. Teal marks unwanted lip movement, which is smaller with the regional edit.">
-      <p class="key"><strong>Teal = unwanted lip movement:</strong> how far the lips moved away from the original speech after the brow edit. Less teal is better.</p>
-      <p>In <em>Model See Model Do</em>, you suggest borrowing the upper-face expression from one performance and the lip motion from another. I tried this on 3D face geometry: I took the brows from one clip and the speech from another clip of the same person, and compared simply blending the two with controls learned for the upper face.</p>
-      <p>Across nine people held out of training, the learned controls reduced unwanted lip movement from 0.48 to 0.37 mm. The catch is that the borrowed brow expression became a little weaker, and that trade-off is what I would most like to understand.</p>
+      <p class="key"><strong>Teal = unwanted lip movement:</strong> how far the lips drifted from the original speech after the brow edit. Less teal is better.</p>
+      <p>Your future-work section suggests taking the upper face from one performance and the lips from another. I tried a simple version on 3D face scans of people speaking. I took a brow raise from one clip and put it on a sentence from another clip of the same person (in the video, &ldquo;Approach your interview with statuesque composure&rdquo;).</p>
+      <p>A plain blend moved the lips too. Controls learned only for the upper face moved them less: 0.48 to 0.37 mm on average, across nine people the model had never seen. But the brows came through a little weaker than in the original clip. I didn&rsquo;t expect that trade-off, and it&rsquo;s the part I&rsquo;d most like to dig into.</p>
       <figure><img src="fig_msmd.png" alt="One speech moment shown as the source, a direct blend and a regional edit, at actual scale. Teal marks unwanted lip movement; there is less teal with the regional edit."><figcaption>One speech moment, shown three ways at actual scale.</figcaption></figure>
 
       <h2>2. Animatomy: keeping a local edit local</h2>
-      <p><em>Animatomy</em> describes how hard it is for animators to make spatially localized edits when a face model links the whole face together. I edited the right cheek along two hand-placed curves, inspired by Animatomy's muscle curves, and measured how much the rest of the face moved.</p>
-      <p>With controls learned for that region, the edit spread about six times less across the face than with a single whole-face PCA model (0.0044 vs 0.0262 mm outside the outline). Most of that gain came from limiting the edit to the region, so the learned part still has to prove itself on moving faces.</p>
-      <figure><img src="fig_animatomy.png" alt="A right-cheek edit with global PCA, masked PCA and a regional edit. Teal shows skin that moved outside the outlined region; global PCA spreads across the whole face."><figcaption>Teal shows skin that moved outside the outlined region. Cheek motion enlarged ×50 so it is visible.</figcaption></figure>
+      <p>Animatomy mentions that it is hard for animators to keep an edit in one place when the model ties the whole face together. I drew two curves on the right cheek, loosely following Animatomy&rsquo;s muscle curves, and asked three models to make the same cheek edit.</p>
+      <p>A single whole-face PCA model moved almost the entire face. Limiting it to the cheek fixed most of that, and controls learned for the cheek did a little better still (0.0044 vs 0.0262 mm of movement outside the outline, about six times less). Honestly, most of the gain came from the limit itself, so the learned part still has to earn its place on moving faces.</p>
+      <figure><img src="fig_animatomy.png" alt="A right-cheek edit with global PCA, masked PCA and a regional edit. Teal shows skin that moved outside the outlined region; global PCA spreads across the whole face."><figcaption>Teal shows skin that moved outside the outlined region. Cheek motion enlarged &times;50 so it is visible.</figcaption></figure>
 
-      <h2>What I would do next</h2>
-      <p>I would record real speech with synchronized audio, compare edits that borrow the same amount of expression, check that the lips still close on cue, and ask animators to judge the clips without knowing which method made them. The goal is facial animation tools that let artists mix and edit one part of a performance while preserving subtle expressions and lip sync.</p>
-      <p class="scope">Scope: both are small pilots on 3D face geometry, with a generic face model and hand-placed curves rather than Animatomy's rig. Lip sync and perceived quality are still open questions.</p>
+      <h2>What I&rsquo;d try next</h2>
+      <p>Record real speech with audio, borrow the same amount of expression with each method, check that the lips still close on &ldquo;p&rdquo; and &ldquo;b&rdquo; sounds, and show the clips to animators without telling them which method made which. If it holds up, it could become a control that artists actually use.</p>
+      <p class="scope">Scope: both are small pilots on 3D face geometry, with a generic face model and hand-placed curves rather than Animatomy&rsquo;s rig. Lip sync and how the result looks to people are still open questions.</p>
 
       <video class="project-video note-video" width="1440" height="1080" controls playsinline preload="metadata" poster="explainer_poster.jpg" aria-label="42-second silent explainer of the brow experiment" data-video-event="note-singh-nhggtzx32e2y">
         <source src="explainer.mp4" type="video/mp4">
