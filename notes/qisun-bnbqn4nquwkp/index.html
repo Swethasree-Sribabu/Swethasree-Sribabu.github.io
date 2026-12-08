@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light">
   <meta name="robots" content="noindex,nofollow">
-  <title>Two small experiments on Animatomy and Model See Model Do | Swethasree Sribabu</title>
+  <title>How small can a facial cue be before viewers miss it on a VR avatar? | Swethasree Sribabu</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="../../style.css">
   <style>
@@ -24,18 +24,18 @@
   <a class="skip-link" href="#main">Skip to content</a>
   <main class="page" id="main" tabindex="-1">
     <article class="project-page note-page">
-      <h1>Can viewers detect a brief facial cue on a VR avatar?</h1>
-      <p>Brief facial cues, such as a quick brow raise, move the face by a fraction of a millimetre. I want to measure how large such a cue must be for a viewer to detect it on an avatar in a headset, and whether this threshold changes when the avatar&rsquo;s head turns.</p>
+      <h1>How small can a facial cue be before viewers miss it on a VR avatar?</h1>
+      <p>Microexpressions and other low-intensity facial cues move the face by a fraction of a millimetre. An avatar in a headset carries them as a stream of blendshape activations. I want to measure how large such a cue must be for a viewer to detect it, and how much data the stream needs to keep it detectable.</p>
 
-      <h2 id="result" data-track="section-result">1. How rounding the tracking data changes a brief cue</h2>
+      <h2 id="result" data-track="section-result">1. Rounding the blendshape activations</h2>
       <img class="note-hero-img" data-track="figure-replay" src="replay_error_chart.png" alt="Bar chart of replay error on the 20 smallest BlendME cues: 27% at 8 bits, 7.05% at 10 bits, 1.93% at 12 bits and 0.13% at 16 bits, with face-data rates from 23.5 to 47.0 kilobits per second.">
-      <p class="key"><strong>Lower is better.</strong> Each bar is the average error after rounding the tracking values to that many bits.</p>
-      <p>I replayed the 20 smallest cues recorded in BlendME with Quest Pro face tracking, after rounding the tracking values to fewer bits. Relative to each cue&rsquo;s peak change, the average error was 27% at 8 bits, 7.05% at 10 bits, 1.93% at 12 bits and 0.13% at 16 bits. At 8 bits, most of the change appears around the brows and eyelids.</p><p>Error in the tracking values is not the same as what a viewer sees. Depending on the cue and the viewing conditions, a small error may be invisible and a larger one may be obvious.</p>
+      <p class="key"><strong>Lower is better.</strong> Each bar is the average error after the activations are rounded to that many bits.</p>
+      <p>BlendME records Quest Pro blendshape activations. I took the 20 smallest facial events, from 11 participants, and rounded their activations to 8, 10, 12 and 16 bits. Relative to each event&rsquo;s peak change, the average error was 27% at 8 bits, 7.05% at 10 bits, 1.93% at 12 bits and 0.13% at 16 bits. At 8 bits, most of the error was around the brows and eyelids.</p><p>This error is measured on the activations, not on what a viewer sees. A viewer study is needed to know which of these errors matter.</p>
 
       <h2 id="next" data-track="section-next">Next step</h2>
-      <p>In a headset, I would show viewers two replays and ask which one contained the cue. I would compare still and turning heads, with and without smoothing, and find the lowest data rate at which the cue is still detected as often as in the original.</p>
+      <p>In a headset, I would show viewers two replays of the same event and ask which one contained the cue. I would compare a still head with a turning head, with and without smoothing, and find the lowest data rate at which viewers detect the cue as often as in the original recording.</p>
       <figure><img data-track="figure-study" src="figure.png" alt="The proposed headset study: detection rate measured at 8, 10, 12 and 16-bit face-data rates, with the head still or turning and smoothing on or off."><figcaption>The proposed study. Headset results are not yet measured.</figcaption></figure>
-      <p class="scope">Scope: an offline replay of recordings I had already analyzed. Viewer detection and live streaming have not been tested.</p>
+      <p class="scope">Scope: an offline replay of 20 events from BlendME participants I had already analyzed. Viewer detection and live streaming have not been tested.</p>
       <video class="project-video note-video" controlslist="nodownload noremoteplayback" disablepictureinpicture oncontextmenu="return false;" width="1280" height="820" controls playsinline preload="metadata" poster="explainer_poster.jpg" aria-label="18-second silent explainer: replay error at each bit depth, and the proposed headset study" data-video-event="note-qisun-bnbqn4nquwkp">
         <source src="explainer.mp4" type="video/mp4">
       </video>
