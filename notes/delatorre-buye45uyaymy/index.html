@@ -5,35 +5,61 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light">
   <meta name="robots" content="noindex,nofollow">
-  <title>Which small facial cues survive headset tracking and rendering? | Swethasree Sribabu</title>
+  <title>Two small experiments on Animatomy and Model See Model Do | Swethasree Sribabu</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="../../style.css">
+  <style>
+    .page{max-width:1120px!important;padding-left:24px;padding-right:24px}
+    .note-page h1{margin-top:2rem}
+    .note-page h2{margin-top:2.5rem;font-size:1.35rem}
+    .note-page img,.note-page video{width:100%;height:auto;border-radius:8px;display:block}
+    .note-hero-still{display:none}
+    @media (prefers-reduced-motion:reduce){.note-hero{display:none}.note-hero-still{display:block}}
+    .key{background:#eef6f5;border-left:4px solid #138a7e;padding:.6rem .9rem;border-radius:4px;margin:1rem 0}
+    .scope{color:#55606b;font-size:.95em}
+    figure{margin:1.25rem 0}
+  </style>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
   <main class="page" id="main" tabindex="-1">
-    <nav class="top-nav" aria-label="Primary"><a href="../../" data-goatcounter-click="return-home">Back to homepage</a></nav>
     <article class="project-page note-page">
-      <h1>Which small facial cues survive headset tracking and rendering?</h1>
-      <p>On scans of people making spontaneous expressions, FLINCH had 9% lower error across the facial regions we measured than FLAME. In a quick follow-up with small movements recorded by a headset, FLAME left about a quarter of the motion unexplained, mostly around the eyes. I’d pair Quest Pro with two cameras recording in sync. Viewers would look for cues like a quick pull at the mouth corner without knowing which version they’re seeing. I’d check for losses during tracking, while SuperHead adds facial detail, and in the final render.</p>
-      <figure>
-        <img src="email_figure_min.png" alt="A recorded eyelid movement appears beside two color maps. The fixed FLAME fit misses more movement around the eyelid than the fit adapted to the headset’s avatar.">
-        <figcaption>Both models fit the same recorded face shape. The maps show where each fit differs from it.</figcaption>
-      </figure>
-      <video class="project-video note-video" width="1920" height="1210" style="--caption-background:#0f2a38" aria-label="Which small facial cues survive headset tracking and rendering? video explainer" controls playsinline preload="metadata" poster="explainer_poster.png" data-video-event="note-delatorre-buye45uyaymy">
+      <h1>Which small facial cues survive from a VR headset to an avatar?</h1>
+      <p>A quick pull at the corner of the mouth is easy to miss. I want to know whether the Quest Pro captures it, whether SuperHead changes it when it adds detail, and whether a viewer can still see it on the avatar.</p>
+
+      <h2 id="replay" data-track="section-replay">1. Where a headset replay loses small cues</h2>
+      <video class="note-hero" disablepictureinpicture oncontextmenu="return false;" autoplay muted loop playsinline preload="auto" poster="hero_poster.jpg" aria-label="A brief eyelid event replayed from Quest Pro controls on a face rig, fitted with fixed FLAME and with rig-adapted shapes. Orange marks the mismatch around the eyelid."><source src="hero.mp4" type="video/mp4"></video>
+      <img class="note-hero-still" src="hero_poster.jpg" alt="A brief eyelid event fitted with fixed FLAME and with rig-adapted shapes. Orange marks the mismatch around the eyelid.">
+      <p class="key"><strong>Orange shows the mismatch:</strong> how far the fitted face is from the headset-driven target. Less orange is better.</p>
+      <p>I replayed brief eyelid and brow events from BlendME, recorded with Quest Pro face tracking, on a face rig. I then fitted two expression models to each frame, both with 103 shape directions. On 19 subtle events from 12 people not used in fitting, fixed FLAME left 25.3% of the rig motion as error. Shapes adapted to the rig left 0.06%. Most of the FLAME error was around the eyes.</p>
+      <p>The adapted shapes come from the same rig family as the target, so part of this gap is expected. The useful part is where the error sits: around the eyes, where small cues live.</p>
+
+      <h2 id="scans" data-track="section-scans">2. FLINCH on spontaneous 3D face scans</h2>
+      <p>On 22 spontaneous microexpression clips from 12 people (4DME), FLINCH had 9% lower regional error than FLAME 2023 at 70 parameters (0.153 vs 0.167 mm), and lower error for all 12 people.</p>
+      <figure><img data-track="figure-scans-next" src="fig_scans_next.png" alt="Left: FLINCH has 0.153 mm and FLAME 2023 0.167 mm mean regional error on 22 spontaneous clips from 12 people. Right: the proposed study, with two cameras in sync with Quest Pro, measuring at tracking, SuperHead enhancement and final rendering, followed by a blinded viewer test."><figcaption>Left: the scan result. Right: where I would measure next.</figcaption></figure>
+
+      <h2 id="next" data-track="section-next">Next step</h2>
+      <p>I would record the lower face with two cameras in sync with the Quest Pro. I would follow each mouth-corner movement through tracking, SuperHead enhancement and the final render, measuring its size and timing at each step. Viewers would then say whether the left corner, the right corner or neither moved, without knowing which version they saw.</p>
+      <p class="scope">Scope: the replay measures fit to a face driven by the headset, not real skin motion. What viewers can see has not been tested.</p>
+
+      <video class="project-video note-video" controlslist="nodownload noremoteplayback" disablepictureinpicture oncontextmenu="return false;" width="1440" height="1080" controls playsinline preload="metadata" poster="explainer_poster.jpg" aria-label="Silent explainer of the headset replay" data-video-event="note-delatorre-buye45uyaymy">
         <source src="explainer.mp4" type="video/mp4">
-        <a href="explainer.mp4" data-goatcounter-click="note-video-download">Download the video</a>
       </video>
-      <details class="video-transcript">
-        <summary>Text and visual description of the silent video</summary>
-        <ul class="key-facts">
-          <li>Two headset recordings are replayed on an avatar. The video shows the first example at actual scale and then enlarges the motion. In both examples the largest difference is near the eyelid.</li>
-          <li>Both methods fit the same recorded avatar shape. The proposed camera study would check where the headset and avatar lose motion, and what viewers can see.</li>
-        </ul>
-      </details>
     </article>
   </main>
   <script defer src="../../site-analytics.js"></script>
   <script data-goatcounter="https://swethasree.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+  <script>
+  (()=>{const P='delatorre',q=[],s=new Set();
+  const send=()=>{const g=window.goatcounter;if(!g||typeof g.count!=='function')return;while(q.length){const [p,t]=q.shift();try{g.count({path:p,title:t,event:true})}catch(e){q.unshift([p,t]);return}}};
+  const ev=(k,t)=>{const p='note-'+P+'-'+k;if(s.has(p))return;s.add(p);q.push([p,t]);send()};
+  const gc=document.querySelector('script[data-goatcounter]');if(gc)gc.addEventListener('load',send);setInterval(send,3000);
+  const sc=()=>{const h=document.documentElement,max=h.scrollHeight-h.clientHeight;const pct=max>0?(h.scrollTop||document.body.scrollTop)/max*100:100;for(const m of [25,50,75,100])if(pct>=m-1)ev('scroll-'+m,P+': scrolled '+m+'%')};
+  addEventListener('scroll',sc,{passive:true});
+  let vis=0;setInterval(()=>{if(document.visibilityState==='visible'){vis+=5;for(const m of [15,30,60,120,300,600])if(vis>=m)ev('time-'+m+'s',P+': '+m+'s on page')}},5000);
+  if('IntersectionObserver' in window){const o=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting&&e.intersectionRatio>=.5){ev(e.target.dataset.track,P+': saw '+e.target.dataset.track)}},{threshold:[.5]});document.querySelectorAll('[data-track]').forEach(n=>o.observe(n))}
+  document.querySelectorAll('details').forEach(d=>d.addEventListener('toggle',()=>{if(d.open)ev('transcript-open',P+': opened video description')}));
+  })();
+  </script>
 </body>
 </html>
