@@ -5,35 +5,64 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light">
   <meta name="robots" content="noindex,nofollow">
-  <title>Can a compact avatar keep brief expressions during a live conversation? | Swethasree Sribabu</title>
+  <title>Can small face edits keep a smooth edge? | Swethasree Sribabu</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="../../style.css">
+  <style>
+    .page{max-width:960px!important;padding-left:24px;padding-right:24px}
+    .note-page h1{margin-top:2rem}
+    .note-page h2{margin-top:2.5rem;font-size:1.35rem}
+    .note-page img,.note-page video{width:100%;height:auto;border-radius:8px;display:block}
+    .note-hero-still{display:none}
+    @media (prefers-reduced-motion:reduce){.note-hero{display:none}.note-hero-still{display:block}}
+    .key{background:#eef6f5;border-left:4px solid #138a7e;padding:.6rem .9rem;border-radius:4px;margin:1rem 0}
+    .scope{color:#55606b;font-size:.95em}
+    figure{margin:1.25rem 0}
+    .note-page p,.note-page h1,.note-page h2,.note-page .key,.note-page figcaption{max-width:46rem}
+    .note-page p,.note-page .key{font-size:18px;line-height:1.65}
+    .note-page h1{font-size:34px;line-height:1.25}
+    .note-page h2{font-size:24px!important}
+    .note-page figcaption{font-size:15px;color:#55606b}
+    .note-page.project-page{max-width:none}
+    .note-page .note-hero-still{display:none}
+    @media (prefers-reduced-motion:reduce){.note-page .note-hero{display:none}.note-page .note-hero-still{display:block}}
+    .note-page figure img{max-height:none}
+    .note-page .key{max-width:none!important;font-size:15px!important;line-height:1.5;padding:.45rem .8rem;margin:.5rem 0 1.25rem}
+    .note-page p,.note-page h1,.note-page h2,.note-page figcaption{max-width:none!important}
+  </style>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
   <main class="page" id="main" tabindex="-1">
-    <nav class="top-nav" aria-label="Primary"><a href="../../" data-goatcounter-click="return-home">Back to homepage</a></nav>
     <article class="project-page note-page">
-      <h1>Can a compact avatar keep brief expressions during a live conversation?</h1>
-      <p>I tested face edits on scans from 176 Ava-256 participants who were kept out of training. Controls for specific areas reduced unwanted movement elsewhere on the face. For small edits, I compared a shared set of controls with separate sets for different expression strengths. The shared set did better when both used the same amount of storage. I’d next edit expressions captured live and use the camera to choose the controls. I’d compare with GEM and a method that edits small patches of the face, using the same memory and response time.</p>
-      <figure>
-        <img src="email_figure_min.png" alt="The same edit appears on three faces. Color outside the outlined area shows more unwanted movement with whole-face controls than with either set of local controls.">
-        <figcaption>One simulated edit shows where the face moves outside the outline. The motion is enlarged.</figcaption>
-      </figure>
-      <video class="project-video note-video" width="1920" height="1210" style="--caption-background:#ecf3f3" aria-label="Can a compact avatar keep brief expressions during a live conversation? video explainer" controls playsinline preload="metadata" poster="explainer_poster.png" data-video-event="note-thies-c4zmyba76h5r">
-        <source src="explainer.mp4" type="video/mp4">
-        <a href="explainer.mp4" data-goatcounter-click="note-video-download">Download the video</a>
-      </video>
-      <details class="video-transcript">
-        <summary>Text and visual description of the silent video</summary>
-        <ul class="key-facts">
-          <li>A gold outline marks the area to edit. The video shows the same edit at actual scale and with the motion enlarged. The colors show how much of the surrounding face moves.</li>
-          <li>Controls for specific areas kept more motion inside the outline. Some versions also made the whole face less accurate. In this test, the methods had the full face shape available to choose their controls.</li>
-        </ul>
-      </details>
+      <h1>Can small face edits keep a smooth edge?</h1>
+      <p>In <em>Gaussian Eigen Models for Human Heads</em>, you point out that a global basis ties changes across the face and suggest local PCA for more control. I kept the global fit inside one edited region and tested whether smoothing the motion just beyond its edge helps. Each fit saw 12 sampled points.</p>
+
+      <h2 id="result" data-track="section-result">1. Less error around the edit</h2>
+      <video class="note-hero" disablepictureinpicture oncontextmenu="return false;" autoplay muted loop playsinline preload="auto" poster="hero_poster.jpg" aria-label="Target edit, masked global PCA and global PCA with smoothing. Teal shows shape error in the strip just outside the edit; there is less teal with smoothing."><source src="hero.mp4" type="video/mp4"></video>
+      <img class="note-hero-still" src="hero_poster.jpg" alt="Target edit, masked global PCA and global PCA with smoothing. Teal shows error in the strip just outside the edit.">
+      <p class="key"><strong>Gold marks the edit; teal shows shape error in the strip just outside it.</strong> Less teal is better. Motion is shown at 8 times its size.</p>
+      <p>Across 176 held-out Ava-256 people, mean error in the strip around the edit fell from 0.077 to 0.064 mm, a 17% reduction (95% interval 15 to 19%). The fit inside the edit stayed the same. On non-neutral scripts from 32 people, the reduction was 22%, and the smoothed fit also beat joint local PCA in the strip.</p>
+      <figure><img data-track="figure" src="figure.png" alt="On non-neutral scripts from 32 held-out people, global PCA with smoothing reduces error inside the edit, in the strip outside it and across strip edges compared with masked global PCA, joint local PCA and local PCA with smoothing."><figcaption>Mean error reductions on non-neutral scripts, with paired 95% bootstrap intervals.</figcaption></figure>
+
+      <h2 id="next" data-track="section-next">Next step</h2>
+      <p>I would compare both fits on GEM&rsquo;s Gaussian positions, using the same headset recording and model size. I would check whether viewers can still see the small movement and whether they notice where the edit ends. The same idea, keeping a local change local, also applies to scanned objects and rooms.</p>
+      <p class="scope">Scope: an offline geometry pilot on low-intensity expressions from Ava-256 PROJECT TRAIN. The 3D input points came from registered face motion.</p>
     </article>
   </main>
   <script defer src="../../site-analytics.js"></script>
   <script data-goatcounter="https://swethasree.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+  <script>
+  (()=>{const P='thies',q=[],s=new Set();
+  const send=()=>{const g=window.goatcounter;if(!g||typeof g.count!=='function')return;while(q.length){const [p,t]=q.shift();try{g.count({path:p,title:t,event:true})}catch(e){q.unshift([p,t]);return}}};
+  const ev=(k,t)=>{const p='note-'+P+'-'+k;if(s.has(p))return;s.add(p);q.push([p,t]);send()};
+  const gc=document.querySelector('script[data-goatcounter]');if(gc)gc.addEventListener('load',send);setInterval(send,3000);
+  const sc=()=>{const h=document.documentElement,max=h.scrollHeight-h.clientHeight;const pct=max>0?(h.scrollTop||document.body.scrollTop)/max*100:100;for(const m of [25,50,75,100])if(pct>=m-1)ev('scroll-'+m,P+': scrolled '+m+'%')};
+  addEventListener('scroll',sc,{passive:true});
+  let vis=0;setInterval(()=>{if(document.visibilityState==='visible'){vis+=5;for(const m of [15,30,60,120,300,600])if(vis>=m)ev('time-'+m+'s',P+': '+m+'s on page')}},5000);
+  if('IntersectionObserver' in window){const o=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting&&e.intersectionRatio>=.5){ev(e.target.dataset.track,P+': saw '+e.target.dataset.track)}},{threshold:[.5]});document.querySelectorAll('[data-track]').forEach(n=>o.observe(n))}
+  document.querySelectorAll('details').forEach(d=>d.addEventListener('toggle',()=>{if(d.open)ev('transcript-open',P+': opened video description')}));
+  })();
+  </script>
 </body>
 </html>
