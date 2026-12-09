@@ -36,18 +36,18 @@
   <main class="page" id="main" tabindex="-1">
     <article class="project-page note-page">
       <h1>Can small face edits keep a smooth edge?</h1>
-      <p>In <em>Gaussian Eigen Models for Human Heads</em>, you point out that a global basis ties changes across the face and suggest local PCA for more control. I kept the global fit inside one edited region and tested whether smoothing the motion just beyond its edge helps. Each fit saw 12 sampled points.</p>
+      <p>In <em>Gaussian Eigen Models for Human Heads</em>, you point out that a global basis ties changes across the face and suggest local PCA for more control. I kept the global fit inside one edited region and tested whether smoothing the motion just beyond its edge helps. Each fit used only 12 sampled points from the face.</p>
 
       <h2 id="result" data-track="section-result">1. Less error around the edit</h2>
       <video class="note-hero" disablepictureinpicture oncontextmenu="return false;" autoplay muted loop playsinline preload="auto" poster="hero_poster.jpg" aria-label="Target edit, masked global PCA and global PCA with smoothing. Teal shows shape error in the strip just outside the edit; there is less teal with smoothing."><source src="hero.mp4" type="video/mp4"></video>
       <img class="note-hero-still" src="hero_poster.jpg" alt="Target edit, masked global PCA and global PCA with smoothing. Teal shows error in the strip just outside the edit.">
       <p class="key"><strong>Gold marks the edit; teal shows shape error in the strip just outside it.</strong> Less teal is better. Motion is shown at 8 times its size.</p>
-      <p>Across 176 held-out Ava-256 people, mean error in the strip around the edit fell from 0.077 to 0.064 mm, a 17% reduction (95% interval 15 to 19%). The fit inside the edit stayed the same. On non-neutral scripts from 32 people, the reduction was 22%, and the smoothed fit also beat joint local PCA in the strip.</p>
-      <figure><img data-track="figure" src="figure.png" alt="On non-neutral scripts from 32 held-out people, global PCA with smoothing reduces error inside the edit, in the strip outside it and across strip edges compared with masked global PCA, joint local PCA and local PCA with smoothing."><figcaption>Mean error reductions on non-neutral scripts, with paired 95% bootstrap intervals.</figcaption></figure>
+      <p>Across 176 held-out people from the Ava-256 dataset, mean error in the strip around the edit fell from 0.077 to 0.064 mm, a 17% reduction (95% interval 15 to 19%). The fit inside the edit stayed the same. On expressive (non-neutral) sequences from 32 people, the reduction was 22%, and the smoothed fit also beat joint local PCA in the strip.</p>
+      <figure><img data-track="figure" src="figure.png" alt="On non-neutral scripts from 32 held-out people, global PCA with smoothing reduces error inside the edit, in the strip outside it and across strip edges compared with masked global PCA, joint local PCA and local PCA with smoothing."><figcaption>Mean error reductions on expressive (non-neutral) sequences, with paired 95% bootstrap intervals.</figcaption></figure>
 
       <h2 id="next" data-track="section-next">Next step</h2>
       <p>I would compare both fits on GEM&rsquo;s Gaussian positions, using the same headset recording and model size. I would check whether viewers can still see the small movement and whether they notice where the edit ends. The same idea, keeping a local change local, also applies to scanned objects and rooms.</p>
-      <p class="scope">Scope: an offline geometry pilot on low-intensity expressions from Ava-256 PROJECT TRAIN. The 3D input points came from registered face motion.</p>
+      <p class="scope">Scope: an offline geometry pilot on low-intensity expressions from the Ava-256 dataset. The 3D points came from tracked face scans.</p>
     </article>
   </main>
   <script defer src="../../site-analytics.js"></script>
