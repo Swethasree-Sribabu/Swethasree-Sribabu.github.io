@@ -36,7 +36,7 @@
   <main class="page" id="main" tabindex="-1">
     <article class="project-page note-page">
       <h1>Can a personalized avatar stay steady and still show microexpressions?</h1>
-      <p>In LoRAvatar, your NeurIPS 2025 paper on personalizing head avatars with registers, the tracked face parameters are smoothed for stable output, and tracking them across frames is suggested as future work. I wanted to know what this kind of smoothing does to a microexpression, and whether tracking across frames could keep it.</p>
+      <p>In LoRAvatar, your NeurIPS 2025 paper on personalizing head avatars with registers, Appendix F.1 notes that 3DMM fitting can be noisy, that the error carries into the generated video, and that improving the face tracking is future work. A common way to steady noisy tracking is to smooth it over time. I wanted to know what that does to a microexpression.</p>
 
       <h2 id="result" data-track="section-result">1. What smoothing does to a microexpression</h2>
       <video class="note-hero" disablepictureinpicture oncontextmenu="return false;" autoplay muted loop playsinline preload="auto" poster="hero_poster.jpg" aria-label="Can a personalized avatar stay steady and still show microexpressions?"><source src="hero.mp4" type="video/mp4"></video>
